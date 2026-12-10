@@ -1,0 +1,35 @@
+📊  RFM ANALYSIS ENGINE  —  CONTROL CENTER,,,,,,,,,
+Configure your business profile and RFM scoring thresholds below. All other sheets update automatically.,,,,,,,,,
+,BUSINESS CONFIGURATION,,,THRESHOLD CONFIGURATION,Score 5 (Best),Score 4,Score 3,Score 2,Score 1 (Worst)
+,,,,,,,,,
+,  ① BUSINESS CONFIGURATION,,,,,,,,
+,Business Name,My Business,,,,,,,
+,Business Type,Retail Store,,,,,,,
+,Primary Re-engagement Channel,WhatsApp,,,,,,,
+,Currency,USD,,,,,,,
+,Data Period Covered,12 months,,,,,,,
+,,,,,,,,,
+,  ② RECENCY THRESHOLDS  (Days Since Last Purchase → lower = better),,,,,,,,
+,,,,Dimension,Score 5 ← Best,Score 4,Score 3,Score 2,Score 1 ← Worst
+,,,,Recency (days),30,60,90,180,181
+,,,,  ℹ️  Score 5 = purchased within Col F days. Score 4 = within Col G days. Score 3 = within Col H days. Score 2 = within Col I days. Score 1 = more than Col J days ago.,,,,,
+,,,,,,,,,
+,  ③ FREQUENCY THRESHOLDS  (Total Purchases → higher = better),,,,,,,,
+,,,,Dimension,Score 5 ← Best,Score 4,Score 3,Score 2,Score 1 ← Worst
+,,,,Frequency (orders),10,6,3,2,1
+,,,,  ℹ️  Score 5 = ≥ Col F purchases. Score 4 = ≥ Col G. Score 3 = ≥ Col H. Score 2 = ≥ Col I. Score 1 = fewer than Col I purchases.,,,,,
+,,,,,,,,,
+,  ④ MONETARY THRESHOLDS  (Total Revenue → higher = better — adjust to your currency & business),,,,,,,,
+,,,,Dimension,Score 5 ← Best,Score 4,Score 3,Score 2,Score 1 ← Worst
+,,,,Monetary (revenue),5000,2000,1000,500,499
+,,,,  ℹ️  Adjust these to match your typical customer revenue range. Score 5 = ≥ Col F revenue. Score 1 = ≤ Col J. Replace defaults with your actual quintile breakpoints.,,,,,
+,,,,,,,,,
+,  ⑤ RFM SEGMENT REFERENCE TABLE  (read-only — for your understanding),,,,,,,,
+,Segment,Score,What It Means,,Recommended Action,,,Channel,
+,🏆 Champion,13–15,"Bought recently, often, and at high value",,"Reward with VIP perks, early access; ask for referrals",,,WhatsApp / Email,
+,💛 Loyal Customer,10–12,"Frequent, high-spend buyers; slightly less recent",,Upsell to higher tiers; enrol in loyalty programme,,,Email / SMS,
+,🌱 Potential Loyalist,8–9,Recent buyers with moderate frequency; strong growth potential,,Personalise follow-up; offer second-purchase incentive,,,WhatsApp / Email,
+,🆕 Recent Customer,6–7,Bought recently but low frequency and spend,,Onboarding sequence; guide toward second purchase,,,SMS / WhatsApp,
+,⚠️ At Risk,4–5,Once valuable but have not returned; churn risk,,Win-back campaign with urgency; offer exclusive discount,,,Email / WhatsApp,
+,😴 Hibernating,2–3,"Low recency, low frequency, low spend; disengaged",,Reactivation offer; low-cost check-in message,,,SMS / Email,
+,💀 Lost,< 2,Have not purchased in a very long time; likely churned,,Deep discount last attempt or graceful sunset from list,,,Email (last attempt),

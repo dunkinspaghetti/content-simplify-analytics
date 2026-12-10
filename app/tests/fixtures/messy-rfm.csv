@@ -1,0 +1,12 @@
+Shop customer list (synthetic test file)
+Made up for tests. Not real data.
+
+"Client Code","Buyer","Region","Total Spent (Rs)","No. of Orders","Last Bought","Notes"
+K001,maya rai,East,"14,378",14,03/07/2026,
+K002,  SANJAY shrestha ,West,"40,275",5,22/03/2026,vip
+K003,Pema Sherpa,,5200,2,2025-11-14,
+K004,Hari Karki,East,abc,6,2026-08-10,bad amount
+K005,Sita Sharma,West,8139,1,not a date,
+,Ghost Row,East,100,1,2026-01-01,no id
+
+K006,Puja Thapa,Central,89355,21,2026-02-20,

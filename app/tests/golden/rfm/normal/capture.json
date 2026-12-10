@@ -1,0 +1,20 @@
+{
+  "engine": "rfm",
+  "dataset": "normal",
+  "sourceScript": "engines/RFM Model/02-Code/GSCode/RFM MODEL Bundle Script Founders Final.md",
+  "tier": "founder",
+  "platform": "google-apps-script",
+  "capturedOn": "2026-10-01",
+  "asOfDate": "2026-10-01",
+  "sheetLocale": "not recorded",
+  "sheetTimeZone": "not recorded",
+  "controlCenterInputs": {},
+  "tabsExported": [
+    "Data Cleaning",
+    "RFM Scoring",
+    "Segment Summary",
+    "Campaign Planner",
+    "Control Center"
+  ],
+  "notes": "Input is input.csv, 200 rows. There are five export files. The asOfDate follows from the sheet: Segment Summary and Campaign Planner print 01 Oct 2026, and C0001 (last purchase 2025-07-03) shows 455 days since, which is 2026-10-01. Locale and time zone were not written down by the capture. Dates print as DD/MM/YYYY because the script sets that number format, so the print does not show the locale. Numbers print with comma thousands and a dot decimal. No Control Center values were typed, so the thresholds are the script defaults (recency 30, 60, 90, 180, 181, frequency 10, 6, 3, 2, 1, monetary 5000, 2000, 1000, 500, 499). No error values (#REF!, #VALUE!, #N/A, #DIV/0!, #ERROR!) appear in any file. On the empty rows below the data, Data Cleaning shows Total Revenue 0.00 and M Score 1 because VALUE of an empty cell is 0 in Sheets. This does not reach a result, because those rows have no Customer ID. Exports use CRLF line endings and no byte order mark. Only the normal dataset was captured. The messy dataset has no expected files yet."
+}

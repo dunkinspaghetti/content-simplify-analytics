@@ -1,0 +1,61 @@
+"📈  CLV + NPS RETENTION ENGINE, Customer Lifetime Value & Loyalty Dashboard",,,,,,,,,
+"💰  Currency Symbol, edit cell D2:",,,$,← Edit to change currency symbol throughout this dashboard,,,Last updated: 21 Nov 2026,,100 LIVE
+AVG CLV,"$88,436",CLV:CAC RATIO,46.96×,PAYBACK,1.5 mo,NPS SCORE,7.2,CHURN RISK,3 HIGH RISK
+🟢 PROMOTERS,,44.3%,,🟡 PASSIVES,,28.3%,,🔴 DETRACTORS,
+🔴 Detractors: 27.3%,,,,📋 Source: 📊 Raw Customer Data  +  📋 NPS Responses  |  All metrics update live as data is entered,,,,,
+,,,,,,,,,
+"📊  PANEL 2, CLV HEALTH BY SEGMENT",,,,,,,,,
+Segment,Avg AOV,Avg Frequency,Avg Lifespan,Avg Margin %,Avg Basic CLV,Avg Margin CLV,Avg Payback (mo),Avg CLV:CAC,Churn Risk Count
+Benchmarks:  CLV:CAC  🟢 ≥3×  |  🟡 1.5–3×  |  🔴 <1.5×     Payback  🟢 ≤12 mo  |  🟡 12–24 mo  |  🔴 >24 mo,,,,,,,,,
+High Value,"5,988.97",7.2,5.0 yrs,40.0%,"221,186.85","92,513.30",1.4,54.48×,0
+Mid Value,"5,913.45",8.2,4.5 yrs,40.4%,"234,411.60","93,320.17",1.8,45.80×,1
+Low Value,"6,663.82",7.4,4.4 yrs,37.3%,"203,067.48","79,351.59",1.5,40.37×,2
+ALL SEGMENTS,"6,186.75",7.6,,,"88,436.20","88,436.20",1.5,46.96×,3
+ℹ️  All segment averages use AVERAGEIFS filtered to ✅ READY rows only. CLV:CAC colour: 🟢 ≥3× healthy | 🟡 1.5–3× monitor | 🔴 <1.5× critical. Payback: 🟢 ≤12 mo | 🟡 12–24 mo | 🔴 >24 mo.,,,,,,,,,
+,,,,,,,,,
+"📋  PANEL 3, NPS SUMMARY & LOYALTY SIGNALS",,,,,,,,,
+OVERALL NPS,,PROMOTERS %,,PASSIVES %,,DETRACTORS %,,TOTAL SURVEYS,
+7.2,,44.3%,,28.3%,,27.3%,,0,
+NPS Benchmarks:  🟢 ≥ +50 (Excellent)  |  🟡 +10 to +49 (Good)  |  🔴 < +10 (Needs improvement)  |  Industry average varies 30–50,,,,,,,,,
+Segment,Responses,Avg NPS,Promoters,Passives,Detractors,NPS Rating,vs Overall,,
+High Value,105,7.0,48,26,31,🔴 At Risk,-0.2,,
+Mid Value,93,7.2,42,25,26,🟡 Good,+0.0,,
+Low Value,102,7.3,43,34,25,🟡 Good,+0.2,,
+NPS Trend (by response date):,,,No trend data yet,,,,,,
+,,,,,,,,,
+"⚠️  PANEL 4, SEGMENT RISK MATRIX  (CLV Tier × NPS Band)",,,,,,,,,
+"Each cell shows: Count of customers  |  Avg Margin CLV  |  Risk level. NPS bands: Promoter (9–10), Passive (7–8), Detractor (0–6). Red cells = highest churn risk.",,,,,,,,,
+CLV Segment \ NPS Band,🟢 Promoters (9–10),🟡 Passives (7–8),🔴 Detractors (0–6),Avg CLV (all),Risk Assessment,,,,
+High Value,"Count: 15
+Avg CLV: 84,554.40","Count: 11
+Avg CLV: 124,062.87","Count: 8
+Avg CLV: 64,055.57","92,513.30",🔴 High Risk,,,,
+Mid Value,"Count: 13
+Avg CLV: 49,641.34","Count: 10
+Avg CLV: 128,098.98","Count: 10
+Avg CLV: 115,323.84","93,320.17",🔴 High Risk,,,,
+Low Value,"Count: 18
+Avg CLV: 102,156.22","Count: 10
+Avg CLV: 52,951.66","Count: 5
+Avg CLV: 50,054.77","79,351.59",🔴 Critical,,,,
+,,,,,,,,,
+"💰  PANEL 5, RETENTION ROI & REVENUE AT RISK",,,,,,,,,
+Revenue at Risk = Churn Risk Count × Avg Margin CLV per segment.  Retention Opportunity = Revenue at Risk × assumed 60% recoverable with intervention.,,,,,,,,,
+Segment,"Churn Risk
+Count","Avg Margin
+CLV","Revenue at
+Risk","Retention
+Opportunity (60%)",Priority,"Avg Payback
+(mo)",Avg CLV:CAC,,
+High Value,0,"92,513.30",$0.00,$0.00,"🔴 P1, Immediate",1.4,54.48×,,
+Mid Value,1,"93,320.17","$93,320.17","$55,992.10","🟡 P2, This Quarter",1.8,45.80×,,
+Low Value,2,"79,351.59","$158,703.17","$95,221.90","🟢 P3, Planned",1.5,40.37×,,
+TOTAL AT RISK,3,,"$265,308.60","$159,185.16",,,,,
+,,,,,,,,,
+"⚙️  PANEL 6, HEALTH DISTRIBUTION SUMMARY",,,,,,,,,
+🟢 HEALTHY,,,🟡 MONITOR,,,,🔴 CRITICAL,,
+0,,,0,,,,100,,
+Health Score Distribution:,,,,,,,,,
+"ℹ️  Health score combines CLV:CAC Ratio (🟢≥3×), Payback Period (🟢≤12mo), and NPS Score (🟢≥9). Each dimension contributes up to 33 pts. Overall = 🟢≥70 | 🟡40–70 | 🔴<40.",,,,,,,,,
+Total LIVE CLV rows: 100     |     Total NPS responses: 300,,,,,Last built: 21 Nov 2026  |  Re-run Calculations sheet after bulk imports.,,,,
+📊 CLV + NPS Retention Engine  |  Built with Google Apps Script  |  Framework: CLV × NPS × Churn Risk,,,,,,,,,

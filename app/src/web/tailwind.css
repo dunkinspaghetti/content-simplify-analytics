@@ -1,0 +1,6 @@
+/* Tailwind 4 theme and utilities only. No preflight: the few resets the pages need are
+   scoped to .shell in shell.css. The design tokens come from theme.css. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "./theme.css";

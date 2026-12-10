@@ -1,0 +1,18 @@
+{
+  "engine": "aida",
+  "dataset": "messy",
+  "sourceScript": "engines/AIDA Model/02-Code/GSCode/AIDA MODEL Bundle Script Founders Final.md",
+  "tier": "founder",
+  "platform": "google-apps-script",
+  "capturedOn": "2026-11-21",
+  "asOfDate": "2026-11-21",
+  "sheetLocale": "en_US",
+  "sheetTimeZone": "Asia/Kathmandu",
+  "controlCenterInputs": {},
+  "tabsExported": [
+    "Data Cleaning",
+    "Calculations",
+    "Dashboard"
+  ],
+  "notes": "input.csv, 128 data rows, pasted values only. No Control Center values typed. Error cells in calculations.csv (measured 2026-11-21): #REF! at G3 and L3 (header row of the Awareness and Action blocks), #N/A in K1005 to K1013 (7 cells), #REF! in E1010 to E1012 and K1010 to K1012 (summary block under the table). Dashboard and Data Cleaning show none. Same cells in normal and messy."
+}

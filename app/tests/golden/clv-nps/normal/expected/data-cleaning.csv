@@ -1,0 +1,303 @@
+"🧹 DATA CLEANING  |  CLV + NPS Retention Engine  |  Validates and normalises Raw data, do not edit directly",,,,,,,,,,,,,,,,
+"📊 CLV DATA, Cleaned & Validated (Mirrors Raw Customer Data cols A–F + computed KPIs)",,,,,,,,,,,,"📋 NPS DATA, Cleaned & Validated",,,,
+Segment (Cleaned),AOV (Cleaned),Frequency (Cleaned),Lifespan (Cleaned),Margin % (Cleaned),CAC (Cleaned),Basic CLV,Margin-Adj CLV,Payback (months),CLV:CAC Ratio,Churn Risk,CLV Flag,NPS Date (Cleaned),NPS Segment (Cleaned),NPS Score (Cleaned),NPS Category,NPS Flag
+High Value,"4,457.00",10.7,3.8,60.0%,787.00,"182,377.77","109,426.66",0.2,139.04×,✅ STABLE,✅ READY,24/05/2024,High Value,7,Passive,✅ READY
+Mid Value,"8,398.00",1.2,7.2,16.0%,"1,321.00","70,334.93","11,253.59",1.6,8.52×,✅ STABLE,✅ READY,11/11/2024,Mid Value,9,Promoter,✅ READY
+Low Value,"10,686.00",2.4,3.7,40.0%,"4,333.00","94,718.57","37,887.43",2.1,8.74×,✅ STABLE,✅ READY,18/07/2024,High Value,10,Promoter,✅ READY
+High Value,504.00,12.7,4.9,25.0%,"3,374.00","31,122.81","7,780.70",6.3,2.31×,✅ STABLE,✅ READY,04/06/2024,Mid Value,10,Promoter,✅ READY
+Mid Value,"4,592.00",4.5,2.9,49.0%,"1,176.00","59,188.12","29,002.18",0.7,24.66×,✅ STABLE,✅ READY,13/02/2024,Mid Value,5,Detractor,✅ READY
+Low Value,"10,749.00",1.4,4.9,19.0%,"3,553.00","74,567.96","14,167.91",2.8,3.99×,✅ STABLE,✅ READY,15/02/2024,Mid Value,9,Promoter,✅ READY
+High Value,"2,542.00",11.4,6.8,64.0%,"3,013.00","198,038.07","126,744.36",1.2,42.07×,✅ STABLE,✅ READY,22/08/2024,Mid Value,4,Detractor,✅ READY
+Mid Value,"3,722.00",10.1,5.9,30.0%,"3,892.00","221,793.98","66,538.19",1.2,17.10×,✅ STABLE,✅ READY,05/11/2024,Low Value,8,Passive,✅ READY
+Low Value,"5,426.00",12.3,4.4,53.0%,"4,117.00","290,704.46","154,073.36",0.7,37.42×,✅ STABLE,✅ READY,28/01/2024,Mid Value,7,Passive,✅ READY
+High Value,"11,506.00",12.8,6.8,63.0%,"1,813.00","1,001,971.25","631,241.88",0.1,348.18×,✅ STABLE,✅ READY,18/01/2024,Low Value,7,Passive,✅ READY
+Mid Value,"11,159.00",12.2,7.5,38.0%,"1,687.00","1,012,796.42","384,862.64",0.1,228.13×,✅ STABLE,✅ READY,25/10/2024,Low Value,7,Passive,✅ READY
+Low Value,"1,870.00",0.9,3.5,16.0%,"1,586.00","5,955.95",952.95,11.2,0.60×,⚠️ HIGH RISK,✅ READY,01/04/2024,High Value,9,Promoter,✅ READY
+High Value,"3,153.00",4.3,7.8,45.0%,419.00,"104,096.30","46,843.33",0.4,111.80×,✅ STABLE,✅ READY,08/05/2024,High Value,10,Promoter,✅ READY
+Mid Value,"2,342.00",7.2,4.6,20.0%,694.00,"76,572.16","15,314.43",0.5,22.07×,✅ STABLE,✅ READY,27/05/2024,High Value,10,Promoter,✅ READY
+Low Value,"2,165.00",7.8,1.7,52.0%,"1,452.00","28,345.91","14,739.87",1.0,10.15×,✅ STABLE,✅ READY,01/07/2024,Low Value,8,Passive,✅ READY
+High Value,"5,409.00",2.1,4.6,33.0%,"1,591.00","52,250.94","17,242.81",1.7,10.84×,✅ STABLE,✅ READY,23/08/2024,Mid Value,7,Passive,✅ READY
+Mid Value,571.00,8.4,5.0,60.0%,"1,826.00","23,742.18","14,245.31",4.6,7.80×,✅ STABLE,✅ READY,16/04/2024,Low Value,9,Promoter,✅ READY
+Low Value,"8,112.00",12.8,3.2,13.0%,"4,005.00","328,114.18","42,654.84",0.5,10.65×,✅ STABLE,✅ READY,19/09/2024,Mid Value,10,Promoter,✅ READY
+High Value,"9,380.00",9.7,7.5,54.0%,"3,919.00","682,600.42","368,604.23",0.5,94.06×,✅ STABLE,✅ READY,16/07/2024,Low Value,9,Promoter,✅ READY
+Mid Value,"10,899.00",9.1,1.6,25.0%,"2,440.00","159,386.98","39,846.74",0.3,16.33×,✅ STABLE,✅ READY,26/03/2024,Low Value,10,Promoter,✅ READY
+Low Value,"5,514.00",11.4,2.6,35.0%,"3,888.00","160,854.41","56,299.04",0.7,14.48×,✅ STABLE,✅ READY,03/05/2024,Low Value,9,Promoter,✅ READY
+High Value,"2,590.00",11.3,3.8,42.0%,"1,248.00","111,605.95","46,874.50",0.5,37.56×,✅ STABLE,✅ READY,20/11/2024,Mid Value,10,Promoter,✅ READY
+Mid Value,"5,640.00",13.8,5.4,48.0%,962.00,"419,850.62","201,528.30",0.1,209.49×,✅ STABLE,✅ READY,05/02/2024,Low Value,10,Promoter,✅ READY
+Low Value,"5,828.00",12.5,7.4,49.0%,955.00,"537,069.43","263,164.02",0.2,275.56×,✅ STABLE,✅ READY,01/03/2024,High Value,10,Promoter,✅ READY
+High Value,"10,594.00",4.4,4.5,21.0%,"2,747.00","207,405.09","43,555.07",0.7,15.86×,✅ STABLE,✅ READY,06/05/2024,Low Value,1,Detractor,✅ READY
+Mid Value,"10,315.00",8.7,1.8,28.0%,"3,520.00","165,502.11","46,340.59",0.5,13.16×,✅ STABLE,✅ READY,06/01/2024,High Value,8,Passive,✅ READY
+Low Value,"6,200.00",6.5,5.3,49.0%,"1,638.00","211,727.52","103,746.48",0.5,63.34×,✅ STABLE,✅ READY,05/01/2024,Low Value,7,Passive,✅ READY
+High Value,"7,009.00",1.9,1.9,20.0%,973.00,"25,036.85","5,007.37",0.9,5.15×,✅ STABLE,✅ READY,27/07/2024,High Value,10,Promoter,✅ READY
+Mid Value,"6,520.00",13.7,5.0,65.0%,"3,479.00","448,643.81","291,618.48",0.5,83.82×,✅ STABLE,✅ READY,04/11/2024,Low Value,6,Detractor,✅ READY
+Low Value,"4,277.00",5.9,7.3,27.0%,"4,734.00","185,147.05","49,989.70",2.2,10.56×,✅ STABLE,✅ READY,07/04/2024,Mid Value,8,Passive,✅ READY
+High Value,"10,802.00",11.8,2.9,36.0%,494.00,"371,862.09","133,870.35",0.0,270.99×,✅ STABLE,✅ READY,01/09/2024,Low Value,10,Promoter,✅ READY
+Mid Value,"10,039.00",4.8,1.4,30.0%,"1,885.00","68,811.32","20,643.40",0.5,10.95×,✅ STABLE,✅ READY,04/06/2024,High Value,10,Promoter,✅ READY
+Low Value,"9,298.00",2.1,3.3,42.0%,"3,440.00","63,472.80","26,658.57",2.2,7.75×,✅ STABLE,✅ READY,24/03/2024,Mid Value,9,Promoter,✅ READY
+High Value,"4,159.00",5.0,2.6,52.0%,"1,550.00","53,850.73","28,002.38",0.9,18.07×,✅ STABLE,✅ READY,12/08/2024,Low Value,7,Passive,✅ READY
+Mid Value,"10,838.00",12.0,6.8,39.0%,"4,327.00","875,515.32","341,450.97",0.4,78.91×,✅ STABLE,✅ READY,17/08/2024,High Value,2,Detractor,✅ READY
+Low Value,"4,697.00",9.0,2.3,30.0%,"3,475.00","98,605.53","29,581.66",1.0,8.51×,✅ STABLE,✅ READY,10/01/2024,Mid Value,10,Promoter,✅ READY
+High Value,"1,071.00",11.7,4.1,44.0%,458.00,"51,200.23","22,528.10",0.4,49.19×,✅ STABLE,✅ READY,26/06/2024,Low Value,5,Detractor,✅ READY
+Mid Value,"8,067.00",13.1,6.6,53.0%,"3,506.00","695,362.49","368,542.12",0.4,105.12×,✅ STABLE,✅ READY,26/08/2024,Mid Value,7,Passive,✅ READY
+Low Value,"11,183.00",9.9,7.5,14.0%,"1,980.00","833,659.10","116,712.27",0.2,58.95×,✅ STABLE,✅ READY,11/08/2024,High Value,10,Promoter,✅ READY
+High Value,"7,282.00",8.2,7.6,23.0%,"1,586.00","454,533.70","104,542.75",0.3,65.92×,✅ STABLE,✅ READY,22/05/2024,Mid Value,10,Promoter,✅ READY
+Mid Value,"6,571.00",13.0,1.6,45.0%,"2,255.00","132,609.35","59,674.21",0.3,26.46×,✅ STABLE,✅ READY,24/07/2024,Low Value,5,Detractor,✅ READY
+Low Value,"4,793.00",7.0,0.8,14.0%,"3,595.00","27,354.61","3,829.65",1.3,1.07×,⚠️ HIGH RISK,✅ READY,25/06/2024,Low Value,10,Promoter,✅ READY
+High Value,"11,504.00",4.5,7.4,49.0%,867.00,"379,834.47","186,118.89",0.2,214.67×,✅ STABLE,✅ READY,16/07/2024,Mid Value,4,Detractor,✅ READY
+Mid Value,"2,146.00",5.8,7.2,15.0%,"1,989.00","90,050.88","13,507.63",1.9,6.79×,✅ STABLE,✅ READY,17/05/2024,Mid Value,10,Promoter,✅ READY
+Low Value,"2,685.00",13.8,6.4,18.0%,"1,008.00","236,768.67","42,618.36",0.3,42.28×,✅ STABLE,✅ READY,09/11/2024,Mid Value,2,Detractor,✅ READY
+High Value,"9,519.00",10.5,5.5,23.0%,"2,884.00","547,154.98","125,845.64",0.3,43.64×,✅ STABLE,✅ READY,08/07/2024,Low Value,9,Promoter,✅ READY
+Mid Value,"2,955.00",3.6,1.3,55.0%,"1,138.00","13,622.85","7,492.57",1.3,6.58×,✅ STABLE,✅ READY,15/06/2024,High Value,1,Detractor,✅ READY
+Low Value,"2,499.00",2.1,7.0,33.0%,665.00,"36,577.86","12,070.69",1.5,18.15×,✅ STABLE,✅ READY,23/10/2024,Mid Value,9,Promoter,✅ READY
+High Value,"2,197.00",4.7,3.6,43.0%,957.00,"37,562.77","16,151.99",1.1,16.88×,✅ STABLE,✅ READY,20/03/2024,Mid Value,7,Passive,✅ READY
+Mid Value,"5,834.00",11.1,1.7,36.0%,"4,532.00","108,047.43","38,897.07",0.8,8.58×,✅ STABLE,✅ READY,08/08/2024,Low Value,1,Detractor,✅ READY
+Low Value,"5,511.00",8.6,7.5,58.0%,"3,831.00","356,699.48","206,885.70",1.0,54.00×,✅ STABLE,✅ READY,13/02/2024,Low Value,10,Promoter,✅ READY
+High Value,"9,924.00",4.4,7.9,32.0%,"2,086.00","347,212.97","111,108.15",0.6,53.26×,✅ STABLE,✅ READY,17/08/2024,Low Value,9,Promoter,✅ READY
+Mid Value,"5,964.00",8.5,3.7,15.0%,"4,365.00","189,533.53","28,430.03",1.0,6.51×,✅ STABLE,✅ READY,17/03/2024,Low Value,8,Passive,✅ READY
+Low Value,"4,011.00",8.6,3.1,57.0%,"4,967.00","105,430.74","60,095.52",1.7,12.10×,✅ STABLE,✅ READY,06/04/2024,Low Value,6,Detractor,✅ READY
+High Value,"1,633.00",4.9,0.9,58.0%,"1,424.00","6,825.29","3,958.67",2.2,2.78×,✅ STABLE,✅ READY,13/02/2024,High Value,10,Promoter,✅ READY
+Mid Value,"1,418.00",6.0,4.3,53.0%,"3,121.00","36,532.64","19,362.30",4.4,6.20×,✅ STABLE,✅ READY,16/10/2024,Low Value,10,Promoter,✅ READY
+Low Value,"7,353.00",13.2,6.2,63.0%,"2,884.00","603,653.36","380,301.62",0.4,131.87×,✅ STABLE,✅ READY,01/01/2024,High Value,9,Promoter,✅ READY
+High Value,"1,670.00",6.1,6.4,50.0%,"4,333.00","65,206.15","32,603.08",5.1,7.52×,✅ STABLE,✅ READY,21/11/2024,Low Value,2,Detractor,✅ READY
+Mid Value,"8,743.00",12.0,4.6,16.0%,"4,304.00","478,815.64","76,610.50",0.5,17.80×,✅ STABLE,✅ READY,26/07/2024,High Value,9,Promoter,✅ READY
+Low Value,"1,712.00",4.6,4.6,48.0%,"3,611.00","36,067.05","17,312.18",5.5,4.79×,✅ STABLE,✅ READY,08/09/2024,Low Value,8,Passive,✅ READY
+High Value,"11,065.00",1.4,2.6,51.0%,"2,015.00","38,390.02","19,578.91",1.6,9.72×,✅ STABLE,✅ READY,09/02/2024,High Value,8,Passive,✅ READY
+Mid Value,764.00,6.1,6.8,43.0%,"1,723.00","31,799.74","13,673.89",4.4,7.94×,✅ STABLE,✅ READY,28/02/2024,High Value,0,Detractor,✅ READY
+Low Value,"10,017.00",4.0,5.9,56.0%,"3,210.00","237,202.56","132,833.43",1.0,41.38×,✅ STABLE,✅ READY,19/01/2024,High Value,8,Passive,✅ READY
+High Value,"9,463.00",6.5,4.7,19.0%,"3,331.00","288,035.74","54,726.79",0.7,16.43×,✅ STABLE,✅ READY,02/08/2024,Low Value,7,Passive,✅ READY
+Mid Value,"1,086.00",1.1,1.3,31.0%,"1,452.00","1,570.79",486.95,14.2,0.34×,⚠️ HIGH RISK,✅ READY,10/11/2024,Low Value,10,Promoter,✅ READY
+Low Value,"10,319.00",4.6,7.9,29.0%,"4,436.00","369,378.92","107,119.89",1.1,24.15×,✅ STABLE,✅ READY,25/03/2024,Low Value,4,Detractor,✅ READY
+High Value,"11,657.00",4.7,5.9,15.0%,"3,884.00","325,034.46","48,755.17",0.8,12.55×,✅ STABLE,✅ READY,12/11/2024,High Value,9,Promoter,✅ READY
+Mid Value,"2,524.00",3.2,6.5,39.0%,"3,724.00","52,660.74","20,537.69",5.5,5.51×,✅ STABLE,✅ READY,26/03/2024,High Value,10,Promoter,✅ READY
+Low Value,"4,259.00",11.2,0.8,50.0%,659.00,"38,499.66","19,249.83",0.2,29.21×,✅ STABLE,✅ READY,12/08/2024,High Value,1,Detractor,✅ READY
+High Value,"7,101.00",1.8,5.1,48.0%,"4,512.00","64,603.48","31,009.67",4.3,6.87×,✅ STABLE,✅ READY,27/01/2024,Low Value,9,Promoter,✅ READY
+Mid Value,"10,220.00",13.7,2.7,63.0%,"4,917.00","374,656.00","236,033.28",0.4,48.00×,✅ STABLE,✅ READY,05/10/2024,Mid Value,0,Detractor,✅ READY
+Low Value,"5,965.00",1.3,7.4,16.0%,"1,745.00","58,909.15","9,425.46",2.6,5.40×,✅ STABLE,✅ READY,19/03/2024,High Value,7,Passive,✅ READY
+High Value,"11,245.00",8.6,7.3,40.0%,"4,876.00","704,386.80","281,754.72",0.6,57.78×,✅ STABLE,✅ READY,08/03/2024,Mid Value,7,Passive,✅ READY
+Mid Value,"6,034.00",5.2,5.1,57.0%,"2,982.00","160,656.46","91,574.18",1.1,30.71×,✅ STABLE,✅ READY,27/04/2024,Mid Value,3,Detractor,✅ READY
+Low Value,"8,274.00",6.3,7.5,43.0%,"3,309.00","388,464.30","167,039.65",0.8,50.48×,✅ STABLE,✅ READY,03/07/2024,Mid Value,9,Promoter,✅ READY
+High Value,"2,099.00",11.8,6.7,22.0%,"3,717.00","166,724.41","36,679.37",1.8,9.87×,✅ STABLE,✅ READY,26/08/2024,Mid Value,8,Passive,✅ READY
+Mid Value,"3,001.00",9.5,3.1,61.0%,"4,473.00","89,230.53","54,430.63",1.9,12.17×,✅ STABLE,✅ READY,28/01/2024,High Value,8,Passive,✅ READY
+Low Value,"5,842.00",6.3,1.5,37.0%,"3,253.00","54,490.67","20,161.55",1.1,6.20×,✅ STABLE,✅ READY,21/04/2024,Mid Value,8,Passive,✅ READY
+High Value,"2,853.00",8.6,7.6,49.0%,"3,291.00","185,490.65","90,890.42",1.6,27.62×,✅ STABLE,✅ READY,13/03/2024,High Value,4,Detractor,✅ READY
+Mid Value,"8,960.00",8.6,4.8,16.0%,763.00,"370,114.30","59,218.29",0.1,77.61×,✅ STABLE,✅ READY,09/11/2024,Mid Value,9,Promoter,✅ READY
+Low Value,"7,019.00",11.2,3.3,33.0%,"3,590.00","255,491.60","84,312.23",0.5,23.49×,✅ STABLE,✅ READY,01/10/2024,High Value,10,Promoter,✅ READY
+High Value,"6,876.00",2.0,1.1,34.0%,"2,622.00","14,504.23","4,931.44",2.3,1.88×,✅ STABLE,✅ READY,04/06/2024,Mid Value,6,Detractor,✅ READY
+Mid Value,"8,244.00",5.8,7.3,28.0%,"1,182.00","349,148.24","97,761.51",0.3,82.71×,✅ STABLE,✅ READY,09/08/2024,Mid Value,8,Passive,✅ READY
+Low Value,"10,212.00",11.0,1.5,58.0%,"3,327.00","169,312.92","98,201.49",0.4,29.52×,✅ STABLE,✅ READY,19/10/2024,Low Value,10,Promoter,✅ READY
+High Value,"4,645.00",7.5,7.8,59.0%,"4,900.00","270,959.11","159,865.87",1.7,32.63×,✅ STABLE,✅ READY,07/08/2024,Mid Value,10,Promoter,✅ READY
+Mid Value,"4,850.00",12.8,5.7,43.0%,989.00,"355,307.61","152,782.27",0.2,154.48×,✅ STABLE,✅ READY,17/11/2024,Mid Value,10,Promoter,✅ READY
+Low Value,"8,520.00",6.5,6.7,64.0%,781.00,"369,840.42","236,697.87",0.2,303.07×,✅ STABLE,✅ READY,11/07/2024,Mid Value,10,Promoter,✅ READY
+High Value,"5,558.00",6.5,6.1,33.0%,"1,774.00","220,757.09","72,849.84",0.6,41.07×,✅ STABLE,✅ READY,02/10/2024,Mid Value,9,Promoter,✅ READY
+Mid Value,"5,409.00",7.9,3.0,62.0%,"4,030.00","129,047.92","80,009.71",1.1,19.85×,✅ STABLE,✅ READY,05/11/2024,Low Value,7,Passive,✅ READY
+Low Value,"4,994.00",0.9,7.4,54.0%,799.00,"33,394.88","18,033.23",2.1,22.57×,✅ STABLE,✅ READY,12/01/2024,Low Value,7,Passive,✅ READY
+High Value,"1,897.00",13.2,3.7,55.0%,"4,910.00","93,863.94","51,625.17",2.3,10.51×,✅ STABLE,✅ READY,22/08/2024,High Value,8,Passive,✅ READY
+Mid Value,"7,226.00",9.5,5.3,36.0%,901.00,"363,962.78","131,026.60",0.2,145.42×,✅ STABLE,✅ READY,23/08/2024,Low Value,8,Passive,✅ READY
+Low Value,"8,392.00",12.6,1.9,31.0%,"4,271.00","198,046.16","61,394.31",0.5,14.37×,✅ STABLE,✅ READY,09/09/2024,Mid Value,9,Promoter,✅ READY
+High Value,"5,901.00",4.3,7.6,62.0%,"1,706.00","190,743.33","118,260.87",0.8,69.32×,✅ STABLE,✅ READY,11/05/2024,High Value,8,Passive,✅ READY
+Mid Value,"7,443.00",4.3,1.3,56.0%,"1,976.00","41,156.81","23,047.82",0.7,11.66×,✅ STABLE,✅ READY,18/01/2024,Low Value,7,Passive,✅ READY
+Low Value,"10,902.00",11.4,1.2,14.0%,"4,980.00","151,359.01","21,190.26",0.5,4.26×,✅ STABLE,✅ READY,21/04/2024,Mid Value,1,Detractor,✅ READY
+High Value,"5,326.00",10.3,0.7,13.0%,"1,036.00","39,024.67","5,073.21",0.2,4.90×,✅ STABLE,✅ READY,06/08/2024,Mid Value,3,Detractor,✅ READY
+Mid Value,"2,650.00",3.3,7.9,63.0%,"4,346.00","69,558.00","43,821.54",5.9,10.08×,✅ STABLE,✅ READY,20/08/2024,Low Value,0,Detractor,✅ READY
+Low Value,"10,622.00",5.5,1.1,15.0%,"2,880.00","61,342.05","9,201.31",0.6,3.19×,✅ STABLE,✅ READY,15/02/2024,Low Value,8,Passive,✅ READY
+High Value,"1,034.00",3.3,1.8,23.0%,918.00,"6,086.12","1,399.81",3.3,1.52×,✅ STABLE,✅ READY,04/02/2024,Low Value,10,Promoter,✅ READY
+,,,,,,,,,,,,14/04/2024,Mid Value,9,Promoter,✅ READY
+,,,,,,,,,,,,15/04/2024,Mid Value,4,Detractor,✅ READY
+,,,,,,,,,,,,19/06/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,24/03/2024,High Value,8,Passive,✅ READY
+,,,,,,,,,,,,27/10/2024,High Value,0,Detractor,✅ READY
+,,,,,,,,,,,,11/10/2024,Low Value,10,Promoter,✅ READY
+,,,,,,,,,,,,12/01/2024,Low Value,10,Promoter,✅ READY
+,,,,,,,,,,,,12/04/2024,Low Value,9,Promoter,✅ READY
+,,,,,,,,,,,,23/05/2024,Low Value,10,Promoter,✅ READY
+,,,,,,,,,,,,27/01/2024,High Value,7,Passive,✅ READY
+,,,,,,,,,,,,27/02/2024,High Value,7,Passive,✅ READY
+,,,,,,,,,,,,03/11/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,01/11/2024,High Value,8,Passive,✅ READY
+,,,,,,,,,,,,07/02/2024,Low Value,10,Promoter,✅ READY
+,,,,,,,,,,,,24/08/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,02/07/2024,Mid Value,7,Passive,✅ READY
+,,,,,,,,,,,,26/06/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,21/10/2024,High Value,0,Detractor,✅ READY
+,,,,,,,,,,,,19/07/2024,High Value,2,Detractor,✅ READY
+,,,,,,,,,,,,10/08/2024,High Value,7,Passive,✅ READY
+,,,,,,,,,,,,19/06/2024,Low Value,7,Passive,✅ READY
+,,,,,,,,,,,,18/09/2024,Low Value,2,Detractor,✅ READY
+,,,,,,,,,,,,24/01/2024,High Value,7,Passive,✅ READY
+,,,,,,,,,,,,19/02/2024,Low Value,9,Promoter,✅ READY
+,,,,,,,,,,,,20/08/2024,Mid Value,7,Passive,✅ READY
+,,,,,,,,,,,,24/01/2024,Low Value,7,Passive,✅ READY
+,,,,,,,,,,,,17/01/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,05/06/2024,Low Value,6,Detractor,✅ READY
+,,,,,,,,,,,,27/01/2024,Low Value,5,Detractor,✅ READY
+,,,,,,,,,,,,08/10/2024,Low Value,10,Promoter,✅ READY
+,,,,,,,,,,,,27/03/2024,Low Value,9,Promoter,✅ READY
+,,,,,,,,,,,,18/08/2024,High Value,2,Detractor,✅ READY
+,,,,,,,,,,,,02/04/2024,Low Value,4,Detractor,✅ READY
+,,,,,,,,,,,,01/10/2024,Mid Value,3,Detractor,✅ READY
+,,,,,,,,,,,,12/07/2024,Low Value,4,Detractor,✅ READY
+,,,,,,,,,,,,12/03/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,22/04/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,25/02/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,24/06/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,07/07/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,02/01/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,26/04/2024,High Value,4,Detractor,✅ READY
+,,,,,,,,,,,,19/01/2024,Mid Value,7,Passive,✅ READY
+,,,,,,,,,,,,06/01/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,02/10/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,20/03/2024,Mid Value,7,Passive,✅ READY
+,,,,,,,,,,,,08/10/2024,High Value,8,Passive,✅ READY
+,,,,,,,,,,,,15/05/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,26/06/2024,High Value,8,Passive,✅ READY
+,,,,,,,,,,,,04/10/2024,Mid Value,7,Passive,✅ READY
+,,,,,,,,,,,,01/08/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,08/03/2024,Low Value,9,Promoter,✅ READY
+,,,,,,,,,,,,21/05/2024,Mid Value,5,Detractor,✅ READY
+,,,,,,,,,,,,06/11/2024,High Value,4,Detractor,✅ READY
+,,,,,,,,,,,,15/08/2024,Low Value,0,Detractor,✅ READY
+,,,,,,,,,,,,20/04/2024,Low Value,8,Passive,✅ READY
+,,,,,,,,,,,,16/08/2024,High Value,5,Detractor,✅ READY
+,,,,,,,,,,,,27/09/2024,High Value,8,Passive,✅ READY
+,,,,,,,,,,,,04/05/2024,High Value,6,Detractor,✅ READY
+,,,,,,,,,,,,08/02/2024,Mid Value,8,Passive,✅ READY
+,,,,,,,,,,,,18/07/2024,Low Value,8,Passive,✅ READY
+,,,,,,,,,,,,05/04/2024,Low Value,6,Detractor,✅ READY
+,,,,,,,,,,,,15/02/2024,High Value,2,Detractor,✅ READY
+,,,,,,,,,,,,28/10/2024,Low Value,8,Passive,✅ READY
+,,,,,,,,,,,,28/10/2024,Low Value,10,Promoter,✅ READY
+,,,,,,,,,,,,12/11/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,15/05/2024,Mid Value,9,Promoter,✅ READY
+,,,,,,,,,,,,09/08/2024,Low Value,7,Passive,✅ READY
+,,,,,,,,,,,,06/07/2024,High Value,7,Passive,✅ READY
+,,,,,,,,,,,,24/08/2024,Low Value,8,Passive,✅ READY
+,,,,,,,,,,,,16/11/2024,Mid Value,8,Passive,✅ READY
+,,,,,,,,,,,,23/02/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,21/07/2024,High Value,4,Detractor,✅ READY
+,,,,,,,,,,,,02/05/2024,Low Value,5,Detractor,✅ READY
+,,,,,,,,,,,,08/04/2024,High Value,5,Detractor,✅ READY
+,,,,,,,,,,,,01/09/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,01/04/2024,High Value,3,Detractor,✅ READY
+,,,,,,,,,,,,07/02/2024,Mid Value,6,Detractor,✅ READY
+,,,,,,,,,,,,05/02/2024,Low Value,10,Promoter,✅ READY
+,,,,,,,,,,,,07/06/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,22/01/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,12/09/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,18/11/2024,Mid Value,2,Detractor,✅ READY
+,,,,,,,,,,,,07/05/2024,Low Value,7,Passive,✅ READY
+,,,,,,,,,,,,08/05/2024,Low Value,8,Passive,✅ READY
+,,,,,,,,,,,,18/06/2024,High Value,7,Passive,✅ READY
+,,,,,,,,,,,,09/06/2024,Low Value,1,Detractor,✅ READY
+,,,,,,,,,,,,28/06/2024,Low Value,8,Passive,✅ READY
+,,,,,,,,,,,,04/10/2024,Mid Value,8,Passive,✅ READY
+,,,,,,,,,,,,28/05/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,25/01/2024,Mid Value,4,Detractor,✅ READY
+,,,,,,,,,,,,27/03/2024,Low Value,9,Promoter,✅ READY
+,,,,,,,,,,,,12/07/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,11/04/2024,Low Value,10,Promoter,✅ READY
+,,,,,,,,,,,,25/04/2024,Low Value,8,Passive,✅ READY
+,,,,,,,,,,,,20/09/2024,Low Value,9,Promoter,✅ READY
+,,,,,,,,,,,,17/11/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,22/01/2024,Low Value,10,Promoter,✅ READY
+,,,,,,,,,,,,02/09/2024,Mid Value,7,Passive,✅ READY
+,,,,,,,,,,,,14/11/2024,High Value,1,Detractor,✅ READY
+,,,,,,,,,,,,24/06/2024,Mid Value,9,Promoter,✅ READY
+,,,,,,,,,,,,15/05/2024,High Value,2,Detractor,✅ READY
+,,,,,,,,,,,,04/11/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,13/01/2024,Low Value,7,Passive,✅ READY
+,,,,,,,,,,,,07/09/2024,Low Value,10,Promoter,✅ READY
+,,,,,,,,,,,,08/09/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,05/01/2024,Low Value,0,Detractor,✅ READY
+,,,,,,,,,,,,19/01/2024,Low Value,9,Promoter,✅ READY
+,,,,,,,,,,,,16/05/2024,Low Value,8,Passive,✅ READY
+,,,,,,,,,,,,04/07/2024,Low Value,5,Detractor,✅ READY
+,,,,,,,,,,,,10/04/2024,Mid Value,9,Promoter,✅ READY
+,,,,,,,,,,,,15/05/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,23/04/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,10/11/2024,Low Value,9,Promoter,✅ READY
+,,,,,,,,,,,,14/03/2024,High Value,5,Detractor,✅ READY
+,,,,,,,,,,,,04/07/2024,High Value,3,Detractor,✅ READY
+,,,,,,,,,,,,03/02/2024,Low Value,9,Promoter,✅ READY
+,,,,,,,,,,,,27/09/2024,Low Value,4,Detractor,✅ READY
+,,,,,,,,,,,,17/09/2024,Mid Value,1,Detractor,✅ READY
+,,,,,,,,,,,,21/08/2024,High Value,7,Passive,✅ READY
+,,,,,,,,,,,,16/04/2024,Low Value,0,Detractor,✅ READY
+,,,,,,,,,,,,05/01/2024,Low Value,4,Detractor,✅ READY
+,,,,,,,,,,,,26/10/2024,High Value,7,Passive,✅ READY
+,,,,,,,,,,,,19/09/2024,Mid Value,8,Passive,✅ READY
+,,,,,,,,,,,,04/05/2024,Mid Value,8,Passive,✅ READY
+,,,,,,,,,,,,06/09/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,08/04/2024,Mid Value,1,Detractor,✅ READY
+,,,,,,,,,,,,14/08/2024,Low Value,7,Passive,✅ READY
+,,,,,,,,,,,,12/07/2024,Low Value,9,Promoter,✅ READY
+,,,,,,,,,,,,01/02/2024,Mid Value,9,Promoter,✅ READY
+,,,,,,,,,,,,10/08/2024,Low Value,10,Promoter,✅ READY
+,,,,,,,,,,,,08/06/2024,High Value,2,Detractor,✅ READY
+,,,,,,,,,,,,12/11/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,11/02/2024,Mid Value,3,Detractor,✅ READY
+,,,,,,,,,,,,05/01/2024,Mid Value,0,Detractor,✅ READY
+,,,,,,,,,,,,09/06/2024,Low Value,9,Promoter,✅ READY
+,,,,,,,,,,,,12/10/2024,High Value,0,Detractor,✅ READY
+,,,,,,,,,,,,28/04/2024,Low Value,10,Promoter,✅ READY
+,,,,,,,,,,,,25/06/2024,High Value,2,Detractor,✅ READY
+,,,,,,,,,,,,03/06/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,10/08/2024,Low Value,9,Promoter,✅ READY
+,,,,,,,,,,,,20/02/2024,Low Value,10,Promoter,✅ READY
+,,,,,,,,,,,,12/06/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,21/11/2024,Mid Value,4,Detractor,✅ READY
+,,,,,,,,,,,,25/02/2024,High Value,0,Detractor,✅ READY
+,,,,,,,,,,,,14/08/2024,Low Value,6,Detractor,✅ READY
+,,,,,,,,,,,,20/03/2024,Mid Value,8,Passive,✅ READY
+,,,,,,,,,,,,26/10/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,12/06/2024,High Value,1,Detractor,✅ READY
+,,,,,,,,,,,,03/10/2024,High Value,2,Detractor,✅ READY
+,,,,,,,,,,,,25/06/2024,High Value,8,Passive,✅ READY
+,,,,,,,,,,,,19/08/2024,Mid Value,9,Promoter,✅ READY
+,,,,,,,,,,,,02/11/2024,High Value,8,Passive,✅ READY
+,,,,,,,,,,,,11/08/2024,High Value,4,Detractor,✅ READY
+,,,,,,,,,,,,20/05/2024,Mid Value,9,Promoter,✅ READY
+,,,,,,,,,,,,25/03/2024,Low Value,8,Passive,✅ READY
+,,,,,,,,,,,,23/10/2024,Low Value,8,Passive,✅ READY
+,,,,,,,,,,,,24/04/2024,Mid Value,9,Promoter,✅ READY
+,,,,,,,,,,,,16/01/2024,High Value,7,Passive,✅ READY
+,,,,,,,,,,,,16/02/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,23/01/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,18/10/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,13/03/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,24/04/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,05/06/2024,High Value,7,Passive,✅ READY
+,,,,,,,,,,,,10/05/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,16/01/2024,Low Value,8,Passive,✅ READY
+,,,,,,,,,,,,01/11/2024,Mid Value,4,Detractor,✅ READY
+,,,,,,,,,,,,08/05/2024,Mid Value,7,Passive,✅ READY
+,,,,,,,,,,,,23/02/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,03/11/2024,Low Value,7,Passive,✅ READY
+,,,,,,,,,,,,17/09/2024,Mid Value,7,Passive,✅ READY
+,,,,,,,,,,,,01/05/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,05/06/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,18/01/2024,Mid Value,7,Passive,✅ READY
+,,,,,,,,,,,,15/07/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,21/11/2024,Mid Value,5,Detractor,✅ READY
+,,,,,,,,,,,,22/07/2024,Low Value,0,Detractor,✅ READY
+,,,,,,,,,,,,09/06/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,28/03/2024,High Value,2,Detractor,✅ READY
+,,,,,,,,,,,,13/07/2024,Mid Value,9,Promoter,✅ READY
+,,,,,,,,,,,,01/04/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,23/02/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,14/10/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,06/04/2024,High Value,5,Detractor,✅ READY
+,,,,,,,,,,,,19/03/2024,Mid Value,0,Detractor,✅ READY
+,,,,,,,,,,,,02/04/2024,Mid Value,1,Detractor,✅ READY
+,,,,,,,,,,,,05/04/2024,High Value,10,Promoter,✅ READY
+,,,,,,,,,,,,08/10/2024,Low Value,9,Promoter,✅ READY
+,,,,,,,,,,,,21/09/2024,Low Value,8,Passive,✅ READY
+,,,,,,,,,,,,08/07/2024,Mid Value,10,Promoter,✅ READY
+,,,,,,,,,,,,15/06/2024,Mid Value,4,Detractor,✅ READY
+,,,,,,,,,,,,19/06/2024,Mid Value,2,Detractor,✅ READY
+,,,,,,,,,,,,14/07/2024,High Value,9,Promoter,✅ READY
+,,,,,,,,,,,,28/03/2024,Low Value,9,Promoter,✅ READY
+,,,,,,,,,,,,09/09/2024,High Value,7,Passive,✅ READY
+,,,,,,,,,,,,16/11/2024,High Value,3,Detractor,✅ READY
+,,,,,,,,,,,,23/07/2024,Low Value,8,Passive,✅ READY
+,,,,,,,,,,,,20/04/2024,Low Value,10,Promoter,✅ READY
+,,,,,,,,,,,,13/07/2024,Mid Value,7,Passive,✅ READY

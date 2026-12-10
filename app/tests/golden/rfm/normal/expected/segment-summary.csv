@@ -1,0 +1,33 @@
+📊  RFM SEGMENT SUMMARY DASHBOARD,,,,,,,,,,,
+Business: My Business  |  Currency: USD  |  Period: 12 months,,,,,,Last updated: 01 Oct 2026,,,,,
+,SEGMENT,CUSTOMERS,% OF TOTAL,TOTAL REVENUE,REVENUE %,RECOMMENDED ACTION,,KPI METRIC,VALUE,BENCHMARK,STATUS
+,,,,,,,,,,,
+,  ① RFM SEGMENT HEALTH SCORECARD,,,,,,,  ② KPI SCORECARD,,,
+,🏆 Champion,0,0.0%,0.00,0.0%,Reward with VIP perks & early access. Request referrals.,,Total Customers (READY),200,≥ 30 for reliable segmentation,—
+,💛 Loyal Customer,166,83.0%,"14,285,567.00",96.5%,Upsell to higher tiers. Enrol in loyalty programme.,,Avg RFM Composite Score,10.4,≥ 8 Healthy | 5–7 Monitor | < 5 Critical,🟢 Healthy
+,🌱 Potential Loyalist,27,13.5%,"477,393.00",3.2%,Personalised thank-you + second purchase incentive.,,Total Revenue (READY),"14,798,194.00",Your total customer base revenue,—
+,🆕 Recent Customer,7,3.5%,"35,234.00",0.2%,Onboarding sequence. Guide toward second purchase.,,Champion Revenue Share,0.0%,> 40% = Healthy | 20–40% = Monitor | < 20% = Risk,🔴 Critical
+,⚠️ At Risk,0,0.0%,0.00,0.0%,Win-back campaign with urgency discount. Act now.,,At-Risk Revenue Share,0.0%,< 10% = Healthy | 10–20% = Monitor | > 20% = Critical,🟢 Healthy
+,😴 Hibernating,0,0.0%,0.00,0.0%,Low-cost reactivation offer + check-in message.,,High Churn Risk Customers,0,Lower = better. > 20% of total = urgent,—
+,💀 Lost,0,0.0%,0.00,0.0%,Deep discount last attempt or graceful sunset.,,Avg Recency Score,1.0,≥ 4.0 Healthy | 3–4 Monitor | < 3 Critical,🔴 Critical
+,,,,,,,,Avg Frequency Score,4.4,≥ 4.0 Healthy | 3–4 Monitor | < 3 Critical,🟢 Healthy
+,,,,,,,,,,,
+,  ③ COMPOSITE SCORE DISTRIBUTION BY SEGMENT,,,,,,,,,,
+,,🏆 Champion,💛 Loyal,🌱 Potential,🆕 Recent,⚠️ At Risk,,,,,
+,,—,10.8,8.8,6.6,—,,,,,
+,,,,,,,,,,,
+,Overall Average Composite Score: 10.4 / 15  |  Total Customers Scored: 200,,,,,,,,,,
+,,,,,,,,,,,
+,  ④ REVENUE CONCENTRATION PANEL,,,,,,,,,,
+,Champion Revenue,0.00,Revenue from top-tier customers,,,,,,,,
+,Champion Revenue %,0.0%,> 40% = healthy revenue base,,,,,,,,
+,At-Risk + Lost Revenue,0.00,Revenue at risk of permanent loss,,,,,,,,
+,At-Risk + Lost Revenue %,0.0%,> 20% = urgent intervention needed,,,,,,,,
+,Total Revenue (All Segments),"14,798,194.00",Sum of all READY customer revenue,,,,,,,,
+,,,,,,,,,,,
+,  ⑤ DATA QUALITY PANEL,,,,,,,,,,
+,Customers Scored (READY),200,Rows with all 4 required fields valid,,,,,,,,
+,Raw Rows Entered,200,Total rows with a Customer ID entered,,,,,,,,
+,Flagged / Incomplete Rows,0,Rows excluded from scoring — fix in Raw Data,,,,,,,,
+,High Churn Risk Customers,0,R Score ≤ 2 AND Composite ≤ 5,,,,,,,,
+,Data Period Covered,12 months,Set in Control Center,,,,,,,,

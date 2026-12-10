@@ -1,0 +1,67 @@
+  🔁 Cohort Retention Matrix   |   AARRR Growth Analytics Engine,,,,,,,,,,,,,,,,,,
+  Retention rate at each period offset from activation.  Heatmap: 🟥 0% → 🟨 50% → 🟩 100%,,,,,,,,,,,,,,,,Channel Filter:,All Channels,Cohort Size
+📊 AVG ALL COHORTS,(Average across all READY cohorts),44%,43%,19%,9%,4%,2%,1%,0%,0%,0%,0%,0%,0%,,,15%,"783,075"
+Cohort Period,Channel,"Period 0
+(Activated)",Period 1,Period 2,Period 3,Period 4,Period 5,Period 6,Period 7,Period 8,Period 9,Period 10,Period 11,Period 12,,,"Avg Retention
+(P1–P6)","Cohort Size
+(New Users)"
+Jan 2024,All Channels,57%,39%,15%,6%,2%,1%,0%,0%,0%,0%,0%,0%,0%,,,11%,"35,082"
+Jan 2024,All Channels,54%,52%,27%,14%,7%,4%,2%,1%,1%,0%,0%,0%,0%,,,18%,"14,660"
+Jan 2024,All Channels,49%,34%,11%,4%,1%,0%,0%,0%,0%,0%,0%,0%,0%,,,8%,"12,683"
+Jan 2024,All Channels,25%,43%,18%,8%,3%,1%,1%,0%,0%,0%,0%,0%,0%,,,12%,"9,172"
+Jan 2024,All Channels,25%,53%,28%,15%,8%,4%,2%,1%,1%,0%,0%,0%,0%,,,19%,"5,221"
+Jan 2024,All Channels,34%,42%,18%,8%,3%,1%,1%,0%,0%,0%,0%,0%,0%,,,12%,"12,331"
+Jan 2024,All Channels,45%,35%,12%,4%,2%,1%,0%,0%,0%,0%,0%,0%,0%,,,9%,"6,241"
+Jan 2024,All Channels,40%,39%,15%,6%,2%,1%,0%,0%,0%,0%,0%,0%,0%,,,11%,"31,673"
+Jan 2024,All Channels,39%,43%,19%,8%,4%,2%,1%,0%,0%,0%,0%,0%,0%,,,13%,"36,850"
+Jan 2024,All Channels,24%,34%,12%,4%,1%,0%,0%,0%,0%,0%,0%,0%,0%,,,9%,"16,468"
+Feb 2024,All Channels,41%,41%,17%,7%,3%,1%,0%,0%,0%,0%,0%,0%,0%,,,11%,"17,857"
+Feb 2024,All Channels,54%,38%,14%,5%,2%,1%,0%,0%,0%,0%,0%,0%,0%,,,10%,"17,543"
+Feb 2024,All Channels,37%,58%,34%,20%,11%,7%,4%,2%,1%,1%,0%,0%,0%,,,22%,"20,185"
+Feb 2024,All Channels,59%,47%,22%,10%,5%,2%,1%,0%,0%,0%,0%,0%,0%,,,15%,"27,883"
+Mar 2024,All Channels,41%,45%,20%,9%,4%,2%,1%,0%,0%,0%,0%,0%,0%,,,13%,"12,951"
+Mar 2024,All Channels,50%,39%,15%,6%,2%,1%,0%,0%,0%,0%,0%,0%,0%,,,10%,"26,345"
+Mar 2024,All Channels,30%,46%,21%,10%,4%,2%,1%,0%,0%,0%,0%,0%,0%,,,14%,"26,908"
+Mar 2024,All Channels,37%,53%,28%,15%,8%,4%,2%,1%,1%,0%,0%,0%,0%,,,19%,"38,150"
+Apr 2024,All Channels,39%,32%,10%,3%,1%,0%,0%,0%,0%,0%,0%,0%,0%,,,8%,"26,395"
+Apr 2024,All Channels,41%,30%,9%,3%,1%,0%,0%,0%,0%,0%,0%,0%,0%,,,7%,"30,173"
+Apr 2024,All Channels,54%,22%,5%,1%,0%,0%,0%,0%,0%,0%,0%,0%,0%,,,5%,"22,236"
+Apr 2024,All Channels,56%,37%,14%,5%,2%,1%,0%,0%,0%,0%,0%,0%,0%,,,10%,"34,932"
+May 2024,All Channels,33%,41%,17%,7%,3%,1%,0%,0%,0%,0%,0%,0%,0%,,,12%,"30,100"
+May 2024,All Channels,39%,42%,17%,7%,3%,1%,1%,0%,0%,0%,0%,0%,0%,,,12%,"47,147"
+May 2024,All Channels,41%,25%,6%,2%,0%,0%,0%,0%,0%,0%,0%,0%,0%,,,6%,"29,290"
+May 2024,All Channels,45%,43%,18%,8%,3%,1%,1%,0%,0%,0%,0%,0%,0%,,,12%,"15,105"
+Jun 2024,All Channels,50%,48%,23%,11%,5%,3%,1%,1%,0%,0%,0%,0%,0%,,,15%,"24,388"
+Jun 2024,All Channels,51%,44%,19%,9%,4%,2%,1%,0%,0%,0%,0%,0%,0%,,,13%,"34,808"
+Jun 2024,All Channels,48%,41%,17%,7%,3%,1%,1%,0%,0%,0%,0%,0%,0%,,,12%,"31,042"
+Jun 2024,All Channels,47%,45%,21%,9%,4%,2%,1%,0%,0%,0%,0%,0%,0%,,,14%,"16,427"
+Jul 2024,All Channels,51%,49%,24%,12%,6%,3%,1%,1%,0%,0%,0%,0%,0%,,,16%,"18,960"
+Aug 2024,All Channels,66%,56%,31%,18%,10%,6%,3%,2%,1%,1%,0%,0%,0%,,,21%,"8,920"
+Aug 2024,All Channels,29%,58%,34%,20%,11%,7%,4%,2%,1%,1%,0%,0%,0%,,,22%,"7,935"
+Aug 2024,All Channels,67%,45%,20%,9%,4%,2%,1%,0%,0%,0%,0%,0%,0%,,,14%,"8,191"
+Aug 2024,All Channels,63%,39%,15%,6%,2%,1%,0%,0%,0%,0%,0%,0%,0%,,,11%,"10,916"
+Aug 2024,All Channels,55%,58%,33%,19%,11%,6%,4%,2%,1%,1%,0%,0%,0%,,,22%,"7,312"
+Aug 2024,All Channels,24%,38%,15%,6%,2%,1%,0%,0%,0%,0%,0%,0%,0%,,,10%,"10,595"
+,, , , , , , , , , , , , , ,,, , 
+,, , , , , , , , , , , , , ,,, , 
+,, , , , , , , , , , , , , ,,, , 
+,, , , , , , , , , , , , , ,,, , 
+,, , , , , , , , , , , , , ,,, , 
+,, , , , , , , , , , , , , ,,, , 
+,, , , , , , , , , , , , , ,,, , 
+,, , , , , , , , , , , , , ,,, , 
+,, , , , , , , , , , , , , ,,, , 
+,, , , , , , , , , , , , , ,,, , 
+,, , , , , , , , , , , , , ,,, , 
+,, , , , , , , , , , , , , ,,, , 
+,, , , , , , , , , , , , , ,,, , 
+  ℹ️  Period 0 = Activation Rate (actual).  Period 1 = configured retention window (actual).  Periods 2–12 = geometric decay projection from Period 1 (displayed in grey).,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,
+  📏 Retention Benchmarks by Product Type,,,,,,,,,,,,,,,,,,
+Product Type,,,Period 0 (Activation),,,Period 1 (D30 Retention),,,Period 3 (D90 Est.),,,Notes,,,,,,
+B2B SaaS,,,≥ 50%,,,≥ 30%,,,≥ 20%,,,"Long onboarding, D30 more predictive than D7",,,,,,
+B2C / Freemium,,,≥ 30%,,,≥ 15%,,,≥ 8%,,,High churn normal; focus on activation speed,,,,,,
+Mobile Game,,,≥ 25%,,,≥ 10%,,,≥ 5%,,,D7 is key signal; monetise within first session,,,,,,
+E-learning,,,≥ 40%,,,≥ 20%,,,≥ 12%,,,Completion rate proxies long-term retention,,,,,,
+Marketplace,,,≥ 35%,,,≥ 25%,,,≥ 18%,,,GMV per cohort more important than raw retention,,,,,,
+Community,,,≥ 20%,,,≥ 12%,,,≥ 8%,,,DAU/MAU ratio (stickiness) > raw retention count,,,,,,

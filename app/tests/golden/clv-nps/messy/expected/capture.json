@@ -1,0 +1,18 @@
+{
+  "engine": "clv-nps",
+  "dataset": "messy",
+  "sourceScript": "engines/CLV-NPS Model/02-Code/GSCode/CLV-NPS MODEL Bundle Script Final.md",
+  "tier": "founder",
+  "platform": "google-apps-script",
+  "capturedOn": "2026-11-21",
+  "asOfDate": "2026-11-21",
+  "sheetLocale": "en_US",
+  "sheetTimeZone": "Asia/Kathmandu",
+  "controlCenterInputs": {},
+  "tabsExported": [
+    "Data Cleaning",
+    "Calculations",
+    "Dashboard"
+  ],
+  "notes": "input.csv, 100 data rows, pasted values only. No Control Center values typed. Inputs from the D-62 regenerated file (Customer Segment is High, Mid or Low Value). No #REF!, #N/A, #VALUE! or #DIV/0! in any exported tab (scanned 2026-11-21)."
+}

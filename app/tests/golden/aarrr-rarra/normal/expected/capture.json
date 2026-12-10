@@ -1,0 +1,20 @@
+{
+  "engine": "aarrr-rarra",
+  "dataset": "normal",
+  "sourceScript": "engines/AARRR-RARRA Model/02-Code/GSCode/AARRR-RARRA MODEL Bundle Script Final.md",
+  "tier": "founder",
+  "platform": "google-apps-script",
+  "capturedOn": "2026-11-21",
+  "asOfDate": "2026-11-21",
+  "sheetLocale": "en_US",
+  "sheetTimeZone": "Asia/Kathmandu",
+  "controlCenterInputs": {},
+  "tabsExported": [
+    "Data Cleaning",
+    "AARRR Calculations",
+    "Cohort Retention Matrix",
+    "Growth Accounting",
+    "Control Center"
+  ],
+  "notes": "input.csv, 180 data rows, pasted values only. No Control Center values typed. Inputs from the D-62 regenerated file (six dropdown channels). No #REF!, #N/A, #VALUE! or #DIV/0! in any exported tab (scanned 2026-11-21). Numbers use TODAY(), so they hold for asOfDate 2026-11-21 only."
+}

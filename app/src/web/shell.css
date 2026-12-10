@@ -1,0 +1,62 @@
+/* Base for the app shell (wave 04.1). Tailwind's preflight is not loaded, because the old flow is
+   styled without it, so the few resets the shell needs are scoped to .shell. They sit in the base
+   layer, below every Tailwind utility. */
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-page);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.55;
+}
+
+@layer base {
+  .shell,
+  .shell *,
+  .shell *::before,
+  .shell *::after {
+    box-sizing: border-box;
+    border: 0 solid var(--color-hairline);
+  }
+
+  .shell :where(h1, h2, h3, p, ul, ol, fieldset, legend) {
+    margin: 0;
+    padding: 0;
+    font-size: inherit;
+    font-weight: inherit;
+  }
+
+  .shell :where(ul, ol) {
+    list-style: none;
+  }
+
+  .shell :where(a) {
+    color: inherit;
+    text-decoration: inherit;
+  }
+
+  .shell :where(button, select) {
+    font: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+  }
+
+  .shell :where(button) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+}
+
+@page {
+  size: A4;
+  margin: 14mm;
+}

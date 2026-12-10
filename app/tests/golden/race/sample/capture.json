@@ -1,0 +1,18 @@
+{
+  "engine": "race",
+  "dataset": "sample",
+  "sourceScript": "engines/RACE Model/02-Code/GSCode/RACE MODEL Bundle Script Founders Final.md",
+  "tier": "founder",
+  "platform": "google-apps-script",
+  "capturedOn": "2026-10-01",
+  "asOfDate": "2026-10-01",
+  "sheetLocale": "en_US",
+  "sheetTimeZone": "Asia/Kathmandu",
+  "controlCenterInputs": {},
+  "tabsExported": [
+    "Data Cleaning",
+    "Calculations",
+    "Dashboard"
+  ],
+  "notes": "Input is input.csv after the D-22 channel remap. Pasted into Raw Campaign Data in five pieces: Period and Channel to A, Reach and % New Audience to D, Ad Spend to F, Interactions to Revenue to G, Repeat Buyers to L. Raw columns C, K, M and N were left blank, and the built-in example rows were cleared first. Cleaned Avg Order Value is derived by the script as revenue divided by macro conversions. No error values (#REF!, #VALUE!, #N/A, #ERROR!, #DIV/0!) appear in any exported file. Row counts match the input: 108 READY rows, total ad spend 47,650, total revenue 185,890, total reach 968,040. SPARKLINE cells export as empty or 'No data' text, so the Period Trend rows in dashboard.csv are not comparable values. The Dashboard shows the capture date as its report date, 01 Oct 2026. No Control Center values were typed during the capture. Exports use CRLF line endings and no byte order mark. Data Cleaning and Calculations headers contain line breaks inside quoted cells."
+}

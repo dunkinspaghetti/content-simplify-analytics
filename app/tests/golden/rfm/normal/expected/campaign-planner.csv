@@ -1,0 +1,12 @@
+📋  CAMPAIGN ACTION PLANNER  —  One row per RFM segment. Customise and assign to your team.,,,,,,,,,,
+Business: My Business  |  Default Channel: WhatsApp  |  Currency: USD  |  Updated: 01 Oct 2026,,,,,,,,,,
+Segment,Customers,Re-engagement Channel,Campaign Type,Offer / Message Theme,Priority,Owner,Status,Launch Date,Budget,Notes
+🏆 Champion,0,WhatsApp,VIP Early Access,Early access + exclusive reward for top customers. Ask for referrals & testimonials.,🟢 Low,,Not Started,,,
+💛 Loyal Customer,166,Email,Loyalty Reward,Loyalty points double event + upsell to premium product or service tier.,🟢 Low,,Not Started,,,
+🌱 Potential Loyalist,27,WhatsApp,Upsell,Personalised thank-you message + second purchase incentive (10–15% off next order).,🟡 Medium,,Not Started,,,
+🆕 Recent Customer,7,SMS,Onboarding,Welcome onboarding sequence (3 messages over 2 weeks). Highlight top products.,🟡 Medium,,Not Started,,,
+⚠️ At Risk,0,Email,Win-Back,"Win-back campaign with urgency offer. ""We miss you — here is 20% off, expires in 7 days.""",🔴 High,,Not Started,,,
+😴 Hibernating,0,SMS,Reactivation,Low-cost reactivation offer + casual check-in message. No pressure tone.,🔴 High,,Not Started,,,
+💀 Lost,0,Email,Sunset,Last-chance deep discount (30%+) or graceful sunset: unsubscribe + thank-you message.,🔴 High,,Not Started,,,
+,,,,,,,,,,
+"  ℹ️  Customer counts update automatically. Channel, Campaign Type, Priority, and Status are editable dropdowns. All other fields are free text.",,,,,,,,,,

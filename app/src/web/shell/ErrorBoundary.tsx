@@ -33,7 +33,7 @@ export class ErrorBoundary extends Component<{ children: ReactNode }, { failed: 
           data-page-heading
           tabIndex={-1}
           ref={(el) => el?.focus()}
-          className="font-title text-page-title font-bold outline-none"
+          className="font-title text-page-title font-semibold outline-none"
         >
           Something went wrong on this page
         </h1>

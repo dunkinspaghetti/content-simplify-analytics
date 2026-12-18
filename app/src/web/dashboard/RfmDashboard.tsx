@@ -38,7 +38,7 @@ import {
 
 const group = (s: RfmSegment) => RFM_SEGMENT_TEXT[s].plain;
 
-const th = "sticky top-0 bg-sunken px-3 py-2 font-head text-label font-bold uppercase text-muted";
+const th = "sticky top-0 bg-sunken px-3 py-2 font-head text-label font-semibold text-muted";
 const td = "border-b border-hairline px-3 py-2 align-top";
 const num = "text-right font-num tabular-nums";
 
@@ -170,7 +170,7 @@ export function RfmDashboard({
         <h1
           data-step-heading
           tabIndex={-1}
-          className="mt-2 font-title text-page-title font-bold outline-none"
+          className="mt-2 font-title text-page-title font-semibold outline-none"
         >
           Your customers
         </h1>
@@ -182,7 +182,10 @@ export function RfmDashboard({
 
       {banner}
 
-      <section aria-labelledby="summary-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="summary-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="summary-heading" className="font-head text-section font-semibold">
           {plain.headline}
         </h2>
@@ -275,7 +278,7 @@ export function RfmDashboard({
             {cards.map((c) => (
               <article
                 key={c.segment}
-                className="flex flex-col gap-3 border border-hairline bg-card p-6"
+                className="flex flex-col gap-3 rounded-card border border-hairline bg-card shadow-card p-6"
               >
                 <div className="flex items-center justify-between gap-2">
                   <BandTag word={c.word} />
@@ -420,7 +423,7 @@ function Analyst({
 
   const cut = (key: keyof RfmThresholds, label: string, unit: string) => (
     <fieldset className="flex flex-col gap-2">
-      <legend className="mb-2 font-head text-label font-bold uppercase text-muted">{label}</legend>
+      <legend className="mb-2 font-head text-label font-semibold text-muted">{label}</legend>
       <div className="flex gap-2">
         {draft[key].map((v, i) => (
           <input
@@ -438,7 +441,7 @@ function Analyst({
               next[i] = e.target.value;
               setDraft({ ...draft, [key]: next });
             }}
-            className="h-9 w-20 border border-hairline bg-sunken px-2 text-right font-num tabular-nums"
+            className="h-9 w-20 rounded-sm border border-edge bg-card px-2 text-right font-num tabular-nums"
           />
         ))}
       </div>
@@ -461,7 +464,7 @@ function Analyst({
               setFilter(e.target.value as GroupFilter);
               setShowAll(false);
             }}
-            className="h-8 border border-hairline bg-sunken px-2 text-small"
+            className="h-8 rounded-sm border border-edge bg-card px-2 text-small"
           >
             <option value="all">All customers</option>
             {SEGMENTS.map((s) => (
@@ -519,7 +522,7 @@ function Analyst({
 
       <section
         aria-labelledby="cuts-heading"
-        className="border border-hairline bg-card p-6 print:hidden"
+        className="rounded-card border border-hairline bg-card shadow-card p-6 print:hidden"
       >
         <h2 id="cuts-heading" className="font-head text-section font-semibold">
           Score cut points
@@ -557,7 +560,10 @@ function Analyst({
         </p>
       </section>
 
-      <section aria-labelledby="rows-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="rows-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="rows-heading" className="font-head text-section font-semibold">
           Customer by customer ({list.length})
         </h2>

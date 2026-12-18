@@ -1,12 +1,12 @@
 // ECharts theme from app/design.md (Charts). Hex values must be frontmatter colours: npm run design checks.
 
 export const SERIES = ["#008c7e", "#c08a2e", "#3568b8", "#b4553a", "#8b5c9e", "#5f8a2a"] as const;
-export const SEQ = ["#d4ece8", "#9fd0c7", "#5faea2", "#2f8a7e", "#285c57", "#133f3a"] as const;
-export const INK = "#191c1c";
-export const INK_2 = "#404847";
-export const MUTED = "#68716f";
-export const HAIRLINE = "#bfc8c6";
-export const GRID = "#e1e3e1";
+export const SEQ = ["#e4efe9", "#b9d1bd", "#7f9f79", "#4f7a5e", "#1f4b38", "#122e22"] as const;
+export const INK = "#181c19";
+export const INK_2 = "#525853";
+export const MUTED = "#686f69";
+export const EDGE = "#cfc8ba";
+export const GRID = "#ece8df";
 export const CARD = "#ffffff";
 
 const NUM_FONT = 'system-ui, "Segoe UI", Roboto, sans-serif';
@@ -19,19 +19,23 @@ const valueAxis = {
   splitLine: { lineStyle: { color: GRID, width: 1 } },
 };
 const categoryAxis = {
-  axisLine: { lineStyle: { color: HAIRLINE } },
+  axisLine: { lineStyle: { color: EDGE } },
   axisTick: { show: false },
-  axisLabel: { ...axisLabel, color: INK_2, fontFamily: "Metrophobic, system-ui, sans-serif" },
+  axisLabel: {
+    ...axisLabel,
+    color: INK_2,
+    fontFamily: '"Plus Jakarta Sans", system-ui, sans-serif',
+  },
   splitLine: { show: false },
 };
 
 export const csTheme = {
   color: [...SERIES],
   backgroundColor: "transparent",
-  textStyle: { fontFamily: "Metrophobic, system-ui, sans-serif", color: INK },
+  textStyle: { fontFamily: '"Plus Jakarta Sans", system-ui, sans-serif', color: INK },
   categoryAxis,
   valueAxis,
-  bar: { barMaxWidth: 28, itemStyle: { borderRadius: 0 } },
+  bar: { barMaxWidth: 28, itemStyle: { borderRadius: 4 } },
   line: { lineStyle: { width: 2 }, symbolSize: 8 },
   legend: {
     textStyle: { color: INK_2, fontSize: 12 },
@@ -41,11 +45,11 @@ export const csTheme = {
   },
   tooltip: {
     backgroundColor: CARD,
-    borderColor: HAIRLINE,
+    borderColor: EDGE,
     borderWidth: 1,
-    borderRadius: 0,
-    padding: [8, 12],
+    borderRadius: 12,
+    padding: [10, 14],
     textStyle: { color: INK, fontSize: 13, fontFamily: NUM_FONT },
-    extraCssText: "box-shadow:none;border-radius:0;",
+    extraCssText: "box-shadow:var(--shadow-card);border-radius:12px;",
   },
 };

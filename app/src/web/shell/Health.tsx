@@ -20,7 +20,7 @@ export function Health() {
         <h1
           data-page-heading
           tabIndex={-1}
-          className="font-title text-page-title font-bold outline-none"
+          className="font-title text-page-title font-semibold outline-none"
         >
           Business health
         </h1>
@@ -52,7 +52,7 @@ export function Health() {
             {rows.map(({ tool, run }) => (
               <li
                 key={tool.id}
-                className="col-span-12 flex flex-col gap-3 border border-hairline bg-card p-6 md:col-span-6 lg:col-span-4"
+                className="col-span-12 flex flex-col gap-3 rounded-card border border-hairline bg-card shadow-card p-6 md:col-span-6 lg:col-span-4"
               >
                 <div>
                   <h2 className="font-head text-section font-semibold">{tool.name}</h2>

@@ -21,14 +21,14 @@ const FIELDS = [
   ["Total spent", "4793", "Needed"],
 ] as const;
 
-const th = "px-3 py-2 text-left font-head text-label font-bold uppercase text-muted";
+const th = "px-3 py-2 text-left font-head text-label font-semibold text-muted";
 const td = "border-b border-hairline px-3 py-2";
 
 function Title({ step, lead }: { step: number; lead: string }) {
   return (
     <div className="mb-6 max-w-[720px]">
       <Label>Step {step} of 5</Label>
-      <h1 className="mt-2 font-title text-page-title font-bold">{STEPS[step - 1]}</h1>
+      <h1 className="mt-2 font-title text-page-title font-semibold">{STEPS[step - 1]}</h1>
       <p className="mt-2 text-ink-2">{lead}</p>
     </div>
   );
@@ -51,7 +51,7 @@ function DataIn() {
       <Title step={1} lead="Bring a customer list. One row per customer." />
       <div className="grid grid-cols-12 gap-6">
         <Card title="Your file" className="col-span-7">
-          <div className="flex h-44 flex-col items-start justify-center gap-3 border border-hairline bg-sunken px-6">
+          <div className="flex h-44 flex-col items-start justify-center gap-3 rounded-card border border-hairline bg-sunken px-6">
             <p>Drop a CSV or Excel file here.</p>
             <Button kind="secondary">Choose a file</Button>
             <p className="text-small text-muted">
@@ -127,7 +127,7 @@ function Match() {
                   <select
                     aria-label={`What ${h} means`}
                     defaultValue={FIELDS[i]?.[0]}
-                    className="h-8 w-56 border border-hairline bg-sunken px-2"
+                    className="h-8 w-56 rounded-sm border border-edge bg-card px-2"
                   >
                     {FIELDS.map(([f]) => (
                       <option key={f}>{f}</option>
@@ -208,7 +208,7 @@ function DataCheck() {
             <input
               type="date"
               defaultValue={AS_OF}
-              className="h-9 border border-hairline bg-sunken px-2 font-num"
+              className="h-9 rounded-sm border border-edge bg-card px-2 font-num"
             />
           </label>
           <p className="mt-3 text-small text-ink-2">
@@ -264,7 +264,7 @@ function Next({ currency }: { currency: Currency }) {
                     <td className={td}>{p.campaignType}</td>
                     <td className={`${td} text-ink-2`}>{p.offer}</td>
                     <td className={td}>
-                      <span className="font-head text-label font-bold uppercase">
+                      <span className="font-head text-label font-semibold">
                         {PRIORITY[p.priority]}
                       </span>
                     </td>
@@ -290,7 +290,7 @@ function Next({ currency }: { currency: Currency }) {
             aria-label="Prompt for an AI assistant"
             value={prompt}
             rows={9}
-            className="w-full border border-hairline bg-sunken p-3 font-num text-small"
+            className="w-full rounded-sm border border-edge bg-card p-3 font-num text-small"
           />
           <div className="mt-3">
             <Button>Copy prompt</Button>

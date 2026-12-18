@@ -17,13 +17,13 @@ export function AskAi({
     <div className="print:hidden">
       <p className="text-small text-ink-2">{promptIntro(includesNames)}</p>
       <label className="mt-4 flex flex-col gap-2 text-small">
-        <span className="font-head text-label font-bold uppercase text-muted">
+        <span className="font-head text-label font-semibold text-muted">
           What do you want from the AI?
         </span>
         <select
           value={p.goal}
           onChange={(e) => p.setGoal(e.target.value as PromptGoal)}
-          className="h-9 max-w-md border border-hairline bg-sunken px-2 text-small"
+          className="h-9 max-w-md rounded-sm border border-edge bg-card px-2 text-small"
         >
           {PROMPT_GOALS.map((g) => (
             <option key={g.id} value={g.id}>
@@ -37,7 +37,7 @@ export function AskAi({
         rows={12}
         value={p.prompt}
         aria-label="The question to paste into an AI chat"
-        className="mt-4 w-full border border-hairline bg-sunken p-3 font-num text-small"
+        className="mt-4 w-full rounded-sm border border-edge bg-card p-3 font-num text-small"
       />
       <div className="mt-3 flex items-center gap-4">
         <Button onClick={p.copy}>Copy the question</Button>

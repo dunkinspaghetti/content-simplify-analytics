@@ -62,4 +62,4 @@ Some code comments refer to design documents, specs and decision numbers (such a
 
 ## Licence
 
-MIT, see `LICENSE`. The fonts in `app/public/fonts/` (Catamaran, League Spartan, Metrophobic) are under the SIL Open Font License; their notices sit beside them. Third-party packages installed by npm keep their own licences.
+MIT, see `LICENSE`. The fonts in `app/public/fonts/` (Fraunces, Plus Jakarta Sans) are under the SIL Open Font License; their notices sit beside them. Third-party packages installed by npm keep their own licences.

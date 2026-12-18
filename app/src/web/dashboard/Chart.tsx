@@ -63,7 +63,10 @@ export function Chart({
   }, [option, asTable, empty]);
 
   return (
-    <figure data-chart className="m-0 flex flex-col border border-hairline bg-card p-6">
+    <figure
+      data-chart
+      className="m-0 flex flex-col rounded-card border border-hairline bg-card shadow-card p-6"
+    >
       <div className="flex items-start justify-between gap-4">
         <div>
           <h3 data-chart-title className="font-head text-chart-title font-semibold">
@@ -90,7 +93,7 @@ export function Chart({
               {table.head.map((h, i) => (
                 <th
                   key={h}
-                  className={`px-3 py-2 font-head text-label font-bold uppercase text-muted ${i ? "text-right" : "text-left"}`}
+                  className={`px-3 py-2 font-head text-label font-semibold text-muted ${i ? "text-right" : "text-left"}`}
                 >
                   {h}
                 </th>

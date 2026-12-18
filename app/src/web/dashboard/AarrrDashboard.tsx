@@ -50,7 +50,7 @@ import { Chart } from "./Chart.tsx";
 import { DataNotice } from "./DataNotice.tsx";
 import { NextStep } from "./NextStep.tsx";
 
-const th = "sticky top-0 bg-sunken px-3 py-2 font-head text-label font-bold uppercase text-muted";
+const th = "sticky top-0 bg-sunken px-3 py-2 font-head text-label font-semibold text-muted";
 const td = "border-b border-hairline px-3 py-2 align-top";
 const num = "text-right font-num tabular-nums";
 
@@ -202,7 +202,7 @@ export function AarrrDashboard({
           <h1
             data-step-heading
             tabIndex={-1}
-            className="mt-2 font-title text-page-title font-bold outline-none"
+            className="mt-2 font-title text-page-title font-semibold outline-none"
           >
             Which stage of growth holds you back
           </h1>
@@ -215,7 +215,10 @@ export function AarrrDashboard({
 
       {banner}
 
-      <section aria-labelledby="summary-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="summary-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="summary-heading" className="font-head text-section font-semibold">
           {plain.headline}
         </h2>
@@ -340,7 +343,7 @@ export function AarrrDashboard({
                 {cards.map((c) => (
                   <article
                     key={c.key}
-                    className="flex flex-col gap-3 border border-hairline bg-card p-6"
+                    className="flex flex-col gap-3 rounded-card border border-hairline bg-card shadow-card p-6"
                   >
                     <div>
                       <BandTag word={c.word} />
@@ -442,7 +445,7 @@ function Analyst({ result }: { result: AarrrRunResult }) {
             aria-label="Stage order"
             value={choice}
             onChange={(e) => setChoice(e.target.value as ViewChoice)}
-            className="h-8 border border-hairline bg-sunken px-2 text-small"
+            className="h-8 rounded-sm border border-edge bg-card px-2 text-small"
           >
             <option value="auto">
               Automatic ({f.rarra.viewUsed === "rarra" ? "RARRA" : "AARRR"})
@@ -460,7 +463,7 @@ function Analyst({ result }: { result: AarrrRunResult }) {
               setState(e.target.value as StateFilter);
               setShowAll(false);
             }}
-            className="h-8 border border-hairline bg-sunken px-2 text-small"
+            className="h-8 rounded-sm border border-edge bg-card px-2 text-small"
           >
             <option value="">All rows</option>
             <option value="ready">Used</option>
@@ -477,7 +480,7 @@ function Analyst({ result }: { result: AarrrRunResult }) {
               setWeakest(e.target.value as WeakFilter);
               setShowAll(false);
             }}
-            className="h-8 border border-hairline bg-sunken px-2 text-small"
+            className="h-8 rounded-sm border border-edge bg-card px-2 text-small"
           >
             <option value="">Any stage</option>
             {RATED_STAGES.map((s) => (
@@ -490,7 +493,10 @@ function Analyst({ result }: { result: AarrrRunResult }) {
       </div>
 
       <h2 className="sr-only">Stage, month and channel tables</h2>
-      <section aria-labelledby="stages-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="stages-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="stages-heading" className="font-head text-section font-semibold">
           Stage by stage
         </h2>
@@ -532,7 +538,10 @@ function Analyst({ result }: { result: AarrrRunResult }) {
         </p>
       </section>
 
-      <section aria-labelledby="months-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="months-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="months-heading" className="font-head text-section font-semibold">
           Month by month
         </h2>
@@ -676,7 +685,10 @@ function Analyst({ result }: { result: AarrrRunResult }) {
         )}
       </Card>
 
-      <section aria-labelledby="rows-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="rows-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="rows-heading" className="font-head text-section font-semibold">
           Row by row ({list.length})
         </h2>

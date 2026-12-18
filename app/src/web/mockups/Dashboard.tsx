@@ -33,7 +33,7 @@ const SHARE_PARTS: [string, RfmSegment[]][] = [
   ["Gone quiet or lost", ["hibernating", "lost"]],
 ];
 
-const th = "sticky top-0 bg-sunken px-3 py-2 font-head text-label font-bold uppercase text-muted";
+const th = "sticky top-0 bg-sunken px-3 py-2 font-head text-label font-semibold text-muted";
 const td = "border-b border-hairline px-3 h-9";
 
 export function Dashboard({ view, currency }: { view: View; currency: Currency }) {
@@ -145,7 +145,7 @@ export function Dashboard({ view, currency }: { view: View; currency: Currency }
       <div className="flex items-end justify-between">
         <div>
           <Label>Step 4 of 5 · {view} view</Label>
-          <h1 className="mt-2 font-title text-page-title font-bold">Your customers</h1>
+          <h1 className="mt-2 font-title text-page-title font-semibold">Your customers</h1>
           <p className="mt-2 text-ink-2">
             {summary.totalReady} customers scored as of {longDate(AS_OF)}.
           </p>
@@ -224,7 +224,10 @@ export function Dashboard({ view, currency }: { view: View; currency: Currency }
           {actions.map(([s, w, text]) => {
             const [what, todo, rests] = text(summary.segmentCounts[s], summary.segmentRevenue[s]);
             return (
-              <article key={s} className="flex flex-col gap-3 border border-hairline bg-card p-6">
+              <article
+                key={s}
+                className="flex flex-col gap-3 rounded-card border border-hairline bg-card shadow-card p-6"
+              >
                 <div className="flex items-center justify-between">
                   <BandTag word={w} />
                   <Label as="span">{GROUP[s]}</Label>
@@ -312,7 +315,7 @@ function Analyst({
   const shown = showAll ? list : list.slice(0, 25);
   const cut = (k: keyof RfmThresholds, label: string, unit: string) => (
     <fieldset className="flex flex-col gap-2">
-      <legend className="mb-2 font-head text-label font-bold uppercase text-muted">{label}</legend>
+      <legend className="mb-2 font-head text-label font-semibold text-muted">{label}</legend>
       <div className="flex gap-2">
         {draft[k].map((v, i) => (
           <input
@@ -326,7 +329,7 @@ function Analyst({
               next[i] = Number(e.target.value);
               setDraft({ ...draft, [k]: next });
             }}
-            className="h-9 w-20 border border-hairline bg-sunken px-2 text-right font-num tabular-nums"
+            className="h-9 w-20 rounded-sm border border-edge bg-card px-2 text-right font-num tabular-nums"
           />
         ))}
       </div>
@@ -343,7 +346,7 @@ function Analyst({
           <select
             value={segment}
             onChange={(e) => setSegment(e.target.value as RfmSegment | "all")}
-            className="h-8 border border-hairline bg-sunken px-2 text-small"
+            className="h-8 rounded-sm border border-edge bg-card px-2 text-small"
           >
             <option value="all">All groups</option>
             {SEGMENTS.map((s) => (

@@ -6,23 +6,27 @@
   --shadow-*: initial;
   --inset-shadow-*: initial;
   --drop-shadow-*: initial;
+  --text-shadow-*: initial;
   --font-*: initial;
   --text-*: initial;
 
-  --color-page: #f9faf8;
+  --color-page: #faf8f4;
   --color-card: #ffffff;
-  --color-sunken: #f3f4f2;
-  --color-band: #edeeed;
-  --color-ink: #191c1c;
-  --color-ink-2: #404847;
-  --color-muted: #68716f;
-  --color-hairline: #bfc8c6;
-  --color-rule: #191c1c;
-  --color-primary: #285c57;
-  --color-primary-strong: #184f49;
-  --color-primary-tint: #c3f9f2;
-  --color-secondary: #41627c;
-  --color-focus: #365778;
+  --color-sunken: #f5f2eb;
+  --color-band: #efe7d6;
+  --color-ink: #181c19;
+  --color-ink-2: #525853;
+  --color-muted: #686f69;
+  --color-hairline: #e5e1d8;
+  --color-edge: #cfc8ba;
+  --color-rule: #e5e1d8;
+  --color-primary: #1f4b38;
+  --color-primary-strong: #163829;
+  --color-primary-tint: #e4efe9;
+  --color-secondary: #3d6b54;
+  --color-focus: #1f4b38;
+  --color-leaf-dark: #1f3d30;
+  --color-leaf-light: #7f9f79;
 
   --color-good-bg: #e3f1e6;
   --color-good-fg: #1d5a2c;
@@ -41,34 +45,42 @@
   --color-series-5: #8b5c9e;
   --color-series-6: #5f8a2a;
 
-  --color-seq-1: #d4ece8;
-  --color-seq-2: #9fd0c7;
-  --color-seq-3: #5faea2;
-  --color-seq-4: #2f8a7e;
-  --color-seq-5: #285c57;
-  --color-seq-6: #133f3a;
+  --color-seq-1: #e4efe9;
+  --color-seq-2: #b9d1bd;
+  --color-seq-3: #7f9f79;
+  --color-seq-4: #4f7a5e;
+  --color-seq-5: #1f4b38;
+  --color-seq-6: #122e22;
 
-  --color-grid: #e1e3e1;
-  --color-axis: #bfc8c6;
-  --color-neutral-mid: #edeeed;
+  --color-grid: #ece8df;
+  --color-axis: #cfc8ba;
+  --color-neutral-mid: #efe7d6;
 
-  --font-title: Catamaran, system-ui, sans-serif;
-  --font-head: "League Spartan", Spartan, system-ui, sans-serif;
-  --font-body: Metrophobic, system-ui, sans-serif;
-  /* None of the three faces has tabular figures (checked 2026-11-10), so aligned numbers use this. */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-card: 20px;
+  --radius-full: 9999px;
+  --shadow-card: 0 1px 2px rgba(24, 28, 25, 0.04), 0 8px 24px -12px rgba(24, 28, 25, 0.08);
+  --shadow-card-hover: 0 2px 4px rgba(24, 28, 25, 0.06), 0 16px 32px -14px rgba(31, 75, 56, 0.14);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --font-title: Fraunces, Georgia, "Times New Roman", serif;
+  --font-head: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  /* Plus Jakarta Sans has no tabular figures in the Latin subset we ship, so aligned numbers use this. */
   --font-num: system-ui, "Segoe UI", Roboto, sans-serif;
 
-  --text-page-title: 32px;
-  --text-page-title--line-height: 1.2;
-  --text-page-title--letter-spacing: -0.02em;
+  --text-page-title: 34px;
+  --text-page-title--line-height: 1.15;
+  --text-page-title--letter-spacing: -0.015em;
   --text-section: 20px;
   --text-section--line-height: 1.3;
-  --text-section--letter-spacing: 0.01em;
+  --text-section--letter-spacing: -0.01em;
   --text-chart-title: 16px;
   --text-chart-title--line-height: 1.3;
-  --text-label: 11px;
-  --text-label--line-height: 1.3;
-  --text-label--letter-spacing: 0.14em;
+  --text-label: 13px;
+  --text-label--line-height: 1.35;
+  --text-label--letter-spacing: 0;
   --text-body: 15px;
   --text-body--line-height: 1.55;
   --text-small: 13px;
@@ -79,39 +91,33 @@
   --text-table--line-height: 1.4;
   --text-kpi: 28px;
   --text-kpi--line-height: 1.1;
-  --text-kpi-hero: 44px;
+  --text-kpi-hero: 46px;
   --text-kpi-hero--line-height: 1;
   --text-kpi-hero--letter-spacing: -0.02em;
 }
 
 /* Self-hosted, Latin subset, OFL (app/public/fonts). No Google Fonts call: nothing leaves the browser. */
 @font-face {
-  font-family: Catamaran;
-  font-weight: 700;
-  font-display: swap;
-  src: url("/fonts/catamaran-latin-700-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: "League Spartan";
-  font-weight: 200;
-  font-display: swap;
-  src: url("/fonts/league-spartan-latin-200-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: "League Spartan";
+  font-family: Fraunces;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/league-spartan-latin-600-normal.woff2") format("woff2");
+  src: url("/fonts/fraunces-latin-600-normal.woff2") format("woff2");
 }
 @font-face {
-  font-family: "League Spartan";
-  font-weight: 700;
-  font-display: swap;
-  src: url("/fonts/league-spartan-latin-700-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: Metrophobic;
+  font-family: "Plus Jakarta Sans";
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/metrophobic-latin-400-normal.woff2") format("woff2");
+  src: url("/fonts/plus-jakarta-sans-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/plus-jakarta-sans-latin-600-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/plus-jakarta-sans-latin-700-normal.woff2") format("woff2");
 }

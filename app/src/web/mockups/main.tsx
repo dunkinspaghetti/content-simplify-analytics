@@ -41,11 +41,18 @@ function Header({
     <header className="sticky top-0 z-10 border-b border-rule bg-page">
       <div className="mx-auto flex h-16 max-w-[1280px] items-center gap-6 px-6">
         <a href="#/" className="flex items-center gap-3">
-          <span className="font-title text-[20px] font-bold leading-none tracking-[-0.02em]">
+          <img
+            src={`${import.meta.env.BASE_URL}brand-mark.svg`}
+            alt=""
+            width={32}
+            height={32}
+            className="size-8"
+          />
+          <span className="font-head text-[19px] font-bold leading-none tracking-[-0.02em]">
             Content Simplify
           </span>
           <span aria-hidden="true" className="h-4 w-px bg-hairline" />
-          <span className="font-head text-label font-bold uppercase text-ink-2">Analytics</span>
+          <span className="font-head text-label font-semibold text-ink-2">Analytics</span>
         </a>
         {tool && (
           <div className="border-l border-hairline pl-6">
@@ -69,7 +76,7 @@ function Header({
             <select
               value={currency}
               onChange={(e) => setCurrency(e.target.value as Currency)}
-              className="h-8 border border-hairline bg-sunken px-2 font-num text-small"
+              className="h-8 rounded-sm border border-edge bg-card px-2 font-num text-small"
             >
               {CURRENCIES.map((c) => (
                 <option key={c}>{c}</option>

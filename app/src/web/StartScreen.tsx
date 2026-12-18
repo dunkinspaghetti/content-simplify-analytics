@@ -49,7 +49,7 @@ export function ChooseFile({
   children?: ReactNode;
 }) {
   return (
-    <label className="inline-flex h-9 cursor-pointer items-center border border-ink px-4 font-head text-small font-semibold text-ink hover:bg-ink hover:text-card has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-focus">
+    <label className="inline-flex h-10 cursor-pointer items-center rounded-full border border-ink px-5 transition-colors font-head text-small font-semibold text-ink hover:bg-ink hover:text-card has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-focus">
       {children}
       <input
         type="file"
@@ -109,7 +109,7 @@ export function StartScreen({
               e.preventDefault();
               if (!busy) onFile(e.dataTransfer.files[0]);
             }}
-            className="flex min-h-44 flex-col items-start justify-center gap-3 border border-hairline bg-sunken px-6 py-4"
+            className="flex min-h-44 flex-col items-start justify-center gap-3 rounded-card border border-hairline bg-sunken px-6 py-4"
           >
             <p>Drop a CSV or Excel file here.</p>
             <ChooseFile busy={busy} onFile={onFile} />

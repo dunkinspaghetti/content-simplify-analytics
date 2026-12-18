@@ -116,7 +116,7 @@ export function ImportStep({ sheets, engine, ...rest }: Props) {
           <select
             value={sheetIndex}
             onChange={(e) => pickSheet(Number(e.target.value))}
-            className="h-8 border border-hairline bg-sunken px-2"
+            className="h-8 rounded-sm border border-edge bg-card px-2"
           >
             {sheets.map((s, i) => (
               <option key={s.name} value={i}>
@@ -127,7 +127,7 @@ export function ImportStep({ sheets, engine, ...rest }: Props) {
         </label>
       )}
       <details
-        className="mb-6 border border-hairline bg-card p-6"
+        className="mb-6 rounded-card border border-hairline bg-card shadow-card p-6"
         open={firstRowMissing || suggested !== 0}
       >
         <summary className="cursor-pointer font-head text-small font-semibold">
@@ -327,7 +327,7 @@ function ColumnMatcher({
                           value={d}
                           disabled={busy}
                           onChange={(e) => setField(i, Number(e.target.value))}
-                          className="h-8 w-56 border border-hairline bg-sunken px-2"
+                          className="h-8 w-56 rounded-sm border border-edge bg-card px-2"
                         >
                           <option value={-1}>Not used</option>
                           {columnDefs.map((c, k) => (
@@ -503,7 +503,7 @@ function ColumnMatcher({
                   value={typed.asOf}
                   disabled={busy}
                   onChange={(e) => onTyped({ asOf: e.target.value })}
-                  className="h-9 border border-hairline bg-sunken px-2 font-num"
+                  className="h-9 rounded-sm border border-edge bg-card px-2 font-num"
                 />
               </label>
               <p className="mt-3 text-small text-ink-2">
@@ -545,7 +545,7 @@ function ColumnMatcher({
                       disabled={busy}
                       aria-describedby={`help-${key}`}
                       onChange={(e) => onTyped({ [key]: e.target.value })}
-                      className="h-9 border border-hairline bg-sunken px-2 font-num"
+                      className="h-9 rounded-sm border border-edge bg-card px-2 font-num"
                     />
                     <span id={`help-${key}`} className="text-small text-ink-2">
                       {help}

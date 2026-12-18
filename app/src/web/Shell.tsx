@@ -89,7 +89,7 @@ export function Title({
       <h1
         data-step-heading
         tabIndex={-1}
-        className="mt-2 font-title text-page-title font-bold outline-none"
+        className="mt-2 font-title text-page-title font-semibold outline-none"
       >
         {heading ?? STEPS[step - 1]}
       </h1>

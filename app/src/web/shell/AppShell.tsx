@@ -25,7 +25,7 @@ function Header({ route }: { route: Route }) {
   const { view, setView, currency, setCurrency, resultsShown } = useSettings();
   const tool = route.name === "tool" ? toolById(route.id) : undefined;
   return (
-    <header className="shell sticky top-0 z-10 border-b border-rule bg-page/95 print:hidden">
+    <header className="shell sticky top-0 z-10 border-b border-rule bg-page print:hidden">
       <div className="mx-auto flex min-h-16 max-w-[1280px] flex-wrap items-center gap-x-6 gap-y-2 px-6 py-2">
         <a href={HOME_HREF} className="brand flex items-center gap-2.5">
           <img

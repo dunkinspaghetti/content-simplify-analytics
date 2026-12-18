@@ -95,7 +95,7 @@ export function Segmented<T extends string>({
   onChange: (value: T) => void;
 }) {
   return (
-    <fieldset className="flex rounded-full border border-ink">
+    <fieldset className="flex overflow-hidden rounded-full border border-ink">
       <legend className="sr-only">{label}</legend>
       {options.map((o) => (
         <button
@@ -103,7 +103,7 @@ export function Segmented<T extends string>({
           type="button"
           aria-pressed={o === value}
           onClick={() => onChange(o)}
-          className={`h-8 px-4 font-head text-label font-semibold cursor-pointer transition-colors first:rounded-l-full last:rounded-r-full ${
+          className={`h-8 px-4 font-head text-label font-semibold cursor-pointer transition-colors ${
             o === value ? "bg-ink text-card" : "text-ink hover:bg-sunken"
           }`}
         >

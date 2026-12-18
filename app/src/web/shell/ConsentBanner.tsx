@@ -24,14 +24,14 @@ export function ConsentBanner() {
         <div className="ml-auto flex gap-2">
           <button
             type="button"
-            className="h-9 border border-ink px-4 font-head text-small font-semibold text-ink hover:bg-ink hover:text-card"
+            className="h-10 rounded-full border border-ink px-5 font-head transition-colors text-small font-semibold text-ink hover:bg-ink hover:text-card"
             onClick={() => setAnswered(true)}
           >
             No thanks
           </button>
           <button
             type="button"
-            className="h-9 bg-primary px-4 font-head text-small font-semibold text-card hover:bg-primary-strong"
+            className="h-10 rounded-full bg-primary px-5 font-head transition-colors text-small font-semibold text-card hover:bg-primary-strong"
             onClick={() => {
               analytics().acceptGa4();
               setAnswered(true);

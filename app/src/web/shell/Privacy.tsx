@@ -12,7 +12,7 @@ export function Privacy() {
         <h1
           data-page-heading
           tabIndex={-1}
-          className="font-title text-page-title font-bold outline-none"
+          className="font-title text-page-title font-semibold outline-none"
         >
           How your data is handled
         </h1>

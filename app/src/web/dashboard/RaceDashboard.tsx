@@ -54,7 +54,7 @@ import {
   WORD,
 } from "./race-view.ts";
 
-const th = "sticky top-0 bg-sunken px-3 py-2 font-head text-label font-bold uppercase text-muted";
+const th = "sticky top-0 bg-sunken px-3 py-2 font-head text-label font-semibold text-muted";
 const td = "border-b border-hairline px-3 py-2 align-top";
 const num = "text-right font-num tabular-nums";
 
@@ -180,7 +180,7 @@ export function RaceDashboard({
         <h1
           data-step-heading
           tabIndex={-1}
-          className="mt-2 font-title text-page-title font-bold outline-none"
+          className="mt-2 font-title text-page-title font-semibold outline-none"
         >
           Your marketing
         </h1>
@@ -192,7 +192,10 @@ export function RaceDashboard({
 
       {banner}
 
-      <section aria-labelledby="summary-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="summary-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="summary-heading" className="font-head text-section font-semibold">
           {plain.headline}
         </h2>
@@ -296,7 +299,7 @@ export function RaceDashboard({
             {cards.map((c) => (
               <article
                 key={c.key}
-                className="flex flex-col gap-3 border border-hairline bg-card p-6"
+                className="flex flex-col gap-3 rounded-card border border-hairline bg-card shadow-card p-6"
               >
                 <div className="flex items-center justify-between gap-2">
                   <BandTag word={c.word} />
@@ -427,7 +430,7 @@ function Analyst({
               setChannel(e.target.value);
               setShowAll(false);
             }}
-            className="h-8 border border-hairline bg-sunken px-2 text-small"
+            className="h-8 rounded-sm border border-edge bg-card px-2 text-small"
           >
             <option value={ALL_CHANNELS}>All channels</option>
             {names.map((n) => (
@@ -455,7 +458,10 @@ function Analyst({
         />
       )}
 
-      <section aria-labelledby="channels-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="channels-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="channels-heading" className="font-head text-section font-semibold">
           Channel by channel
         </h2>
@@ -547,7 +553,7 @@ function Analyst({
         )}
 
         <div className="mt-6 border-t border-hairline pt-4 print:hidden">
-          <h3 className="font-head text-label font-bold uppercase text-muted">Set your targets</h3>
+          <h3 className="font-head text-label font-semibold text-muted">Set your targets</h3>
           <p className="mt-2 text-small text-ink-2">
             This is optional. Type what you aim for and press Apply targets. Leave a box empty to
             set no target for it. Percent boxes take a number up to 100, so 5 means 5 in 100.
@@ -566,7 +572,7 @@ function Analyst({
                   aria-describedby={error === null ? undefined : "target-error"}
                   value={draft[f.key]}
                   onChange={(e) => setDraft({ ...draft, [f.key]: e.target.value })}
-                  className="h-9 w-32 border border-hairline bg-sunken px-2 text-right font-num tabular-nums"
+                  className="h-9 w-32 rounded-sm border border-edge bg-card px-2 text-right font-num tabular-nums"
                 />
               </label>
             ))}
@@ -597,7 +603,10 @@ function Analyst({
         </div>
       </Card>
 
-      <section aria-labelledby="rows-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="rows-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="rows-heading" className="font-head text-section font-semibold">
           Row by row ({list.length})
         </h2>

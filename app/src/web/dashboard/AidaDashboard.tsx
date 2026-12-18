@@ -35,7 +35,7 @@ import { Chart } from "./Chart.tsx";
 import { DataNotice } from "./DataNotice.tsx";
 import { NextStep } from "./NextStep.tsx";
 
-const th = "sticky top-0 bg-sunken px-3 py-2 font-head text-label font-bold uppercase text-muted";
+const th = "sticky top-0 bg-sunken px-3 py-2 font-head text-label font-semibold text-muted";
 const td = "border-b border-hairline px-3 py-2 align-top";
 const num = "text-right font-num tabular-nums";
 
@@ -163,7 +163,7 @@ export function AidaDashboard({
           <h1
             data-step-heading
             tabIndex={-1}
-            className="mt-2 font-title text-page-title font-bold outline-none"
+            className="mt-2 font-title text-page-title font-semibold outline-none"
           >
             Where your sales funnel leaks
           </h1>
@@ -176,7 +176,10 @@ export function AidaDashboard({
 
       {banner}
 
-      <section aria-labelledby="summary-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="summary-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="summary-heading" className="font-head text-section font-semibold">
           {plain.headline}
         </h2>
@@ -310,7 +313,7 @@ export function AidaDashboard({
                 {cards.map((c) => (
                   <article
                     key={c.key}
-                    className="flex flex-col gap-3 border border-hairline bg-card p-6"
+                    className="flex flex-col gap-3 rounded-card border border-hairline bg-card shadow-card p-6"
                   >
                     <div>
                       <BandTag word={c.word} />
@@ -444,7 +447,7 @@ function Analyst({ result }: { result: AidaRunResult }) {
               setState(e.target.value as StateFilter);
               setShowAll(false);
             }}
-            className="h-8 border border-hairline bg-sunken px-2 text-small"
+            className="h-8 rounded-sm border border-edge bg-card px-2 text-small"
           >
             <option value="">All rows</option>
             <option value="ready">Used</option>
@@ -460,7 +463,7 @@ function Analyst({ result }: { result: AidaRunResult }) {
               setOutcome(e.target.value as OutcomeFilter);
               setShowAll(false);
             }}
-            className="h-8 border border-hairline bg-sunken px-2 text-small"
+            className="h-8 rounded-sm border border-edge bg-card px-2 text-small"
           >
             <option value="">Everyone</option>
             <option value="converted">{OUTCOME_WORD.converted}</option>
@@ -471,7 +474,10 @@ function Analyst({ result }: { result: AidaRunResult }) {
       </div>
 
       <h2 className="sr-only">Step and group tables</h2>
-      <section aria-labelledby="steps-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="steps-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="steps-heading" className="font-head text-section font-semibold">
           Step by step
         </h2>
@@ -554,7 +560,10 @@ function Analyst({ result }: { result: AidaRunResult }) {
         )}
       </Card>
 
-      <section aria-labelledby="rows-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="rows-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="rows-heading" className="font-head text-section font-semibold">
           Answer by answer ({list.length})
         </h2>

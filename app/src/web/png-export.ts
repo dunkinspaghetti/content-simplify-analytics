@@ -88,7 +88,7 @@ export async function saveChartsPng(root: ParentNode, fileName: string): Promise
   if (!ctx) return false;
   ctx.fillStyle = "#ffffff";
   ctx.fillRect(0, 0, width, height);
-  ctx.fillStyle = "#191c1c";
+  ctx.fillStyle = "#181c19";
   ctx.font = `700 ${TITLE_SIZE * SCALE}px system-ui, "Segoe UI", Roboto, sans-serif`;
   ctx.textBaseline = "top";
   let y = PAD * SCALE;

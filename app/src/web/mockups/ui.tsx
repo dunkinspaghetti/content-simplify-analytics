@@ -5,8 +5,9 @@ export { BandTag, Card, Check, Kpi, Label, Notice, Segmented } from "../shell/ui
 
 type ButtonKind = "primary" | "secondary" | "text";
 const BUTTON: Record<ButtonKind, string> = {
-  primary: "h-9 px-4 bg-primary text-card hover:bg-primary-strong",
-  secondary: "h-9 px-4 border border-ink text-ink hover:bg-ink hover:text-card",
+  primary: "h-10 rounded-full px-5 bg-primary text-card transition-colors hover:bg-primary-strong",
+  secondary:
+    "h-10 rounded-full px-5 border border-ink text-ink transition-colors hover:bg-ink hover:text-card",
   text: "h-9 text-secondary hover:underline underline-offset-4",
 };
 

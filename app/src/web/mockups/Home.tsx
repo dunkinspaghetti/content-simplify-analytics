@@ -38,7 +38,7 @@ export function Home() {
   return (
     <div className="flex flex-col gap-10">
       <div className="max-w-[720px]">
-        <h1 className="font-title text-page-title font-bold">What do you want to find out?</h1>
+        <h1 className="font-title text-page-title font-semibold">What do you want to find out?</h1>
         <p className="mt-3 text-ink-2">
           Pick the question closest to yours. Each tool takes a spreadsheet you already have, checks
           it, and gives you a dashboard and a short list of what to do next.
@@ -52,7 +52,7 @@ export function Home() {
         {TOOLS.map((t) => (
           <article
             key={t.name}
-            className="col-span-6 flex flex-col gap-3 border border-hairline bg-card p-6 lg:col-span-4"
+            className="col-span-6 flex flex-col gap-3 rounded-card border border-hairline bg-card shadow-card p-6 lg:col-span-4"
           >
             <div>
               <h3 className="font-head text-section font-semibold">{t.name}</h3>
@@ -71,7 +71,7 @@ export function Home() {
             </div>
           </article>
         ))}
-        <article className="col-span-6 flex flex-col gap-3 border border-hairline bg-sunken p-6 lg:col-span-4">
+        <article className="col-span-6 flex flex-col gap-3 rounded-card border border-hairline bg-sunken p-6 lg:col-span-4">
           <h3 className="font-head text-section font-semibold">Business health</h3>
           <p className="text-ink-2">
             After you run two or more tools, this page puts every result from this visit side by

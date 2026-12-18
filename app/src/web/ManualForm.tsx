@@ -82,7 +82,7 @@ export function ManualForm({ disabled, onRun, onBack }: Props) {
                         disabled={disabled}
                         aria-label={`${c.label}, row ${r + 1}`}
                         onChange={(e) => setCell(r, j, e.target.value)}
-                        className="h-8 w-28 border border-hairline bg-sunken px-2"
+                        className="h-8 w-28 rounded-sm border border-edge bg-card px-2"
                       />
                     </td>
                   ))}

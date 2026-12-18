@@ -9,14 +9,15 @@ export function Label({
   children: ReactNode;
   as?: "p" | "span" | "h3";
 }) {
-  return <Tag className="font-head text-label font-bold uppercase text-muted">{children}</Tag>;
+  return <Tag className="font-head text-label font-semibold text-muted">{children}</Tag>;
 }
 
 type ButtonKind = "primary" | "secondary" | "text";
 const BUTTON: Record<ButtonKind, string> = {
-  primary: "h-9 px-4 bg-primary text-card hover:bg-primary-strong",
-  secondary: "h-9 px-4 border border-ink text-ink hover:bg-ink hover:text-card",
-  text: "h-9 text-secondary hover:underline underline-offset-4",
+  primary: "h-10 rounded-full px-5 bg-primary text-card transition-colors hover:bg-primary-strong",
+  secondary:
+    "h-10 rounded-full px-5 border border-ink text-ink transition-colors hover:bg-ink hover:text-card",
+  text: "h-10 text-secondary hover:underline underline-offset-4",
 };
 
 export function LinkButton({
@@ -48,7 +49,7 @@ export function Card({
   className?: string;
 }) {
   return (
-    <section className={`border border-hairline bg-card p-6 ${className}`}>
+    <section className={`rounded-card border border-hairline bg-card shadow-card p-6 ${className}`}>
       {title && (
         <div className="mb-4">
           <Label as="h3">{title}</Label>
@@ -75,7 +76,7 @@ export function Notice({
   children: ReactNode;
 }) {
   return (
-    <aside className={`border-l-2 ${NOTICE[kind]} bg-sunken px-4 py-3`}>
+    <aside className={`rounded-md border-l-4 ${NOTICE[kind]} bg-sunken px-4 py-3`}>
       <Label>{title}</Label>
       <div className="mt-1.5 text-small text-ink-2">{children}</div>
     </aside>
@@ -94,7 +95,7 @@ export function Segmented<T extends string>({
   onChange: (value: T) => void;
 }) {
   return (
-    <fieldset className="flex border border-ink">
+    <fieldset className="flex rounded-full border border-ink">
       <legend className="sr-only">{label}</legend>
       {options.map((o) => (
         <button
@@ -102,7 +103,7 @@ export function Segmented<T extends string>({
           type="button"
           aria-pressed={o === value}
           onClick={() => onChange(o)}
-          className={`h-8 px-3 font-head text-label font-bold uppercase cursor-pointer ${
+          className={`h-8 px-4 font-head text-label font-semibold cursor-pointer transition-colors first:rounded-l-full last:rounded-r-full ${
             o === value ? "bg-ink text-card" : "text-ink hover:bg-sunken"
           }`}
         >
@@ -126,9 +127,9 @@ export function BandTag({ word }: { word: Word }) {
   const [box, dot] = BAND_CLASS[word];
   return (
     <span
-      className={`${box} inline-flex items-center gap-1.5 px-2 py-1 font-head text-label font-bold uppercase`}
+      className={`${box} inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-head text-label font-semibold`}
     >
-      <span aria-hidden="true" className={`${dot} size-2`} />
+      <span aria-hidden="true" className={`${dot} size-2 rounded-full`} />
       {word}
     </span>
   );
@@ -171,11 +172,11 @@ export function Kpi({
   hero?: boolean;
 }) {
   return (
-    <section className="flex flex-col gap-3 border border-hairline bg-card p-6">
+    <section className="flex flex-col gap-3 rounded-card border border-hairline bg-card shadow-card p-6">
       <Label as="h3">{label}</Label>
       <p
         className={
-          hero ? "font-head text-kpi-hero font-extralight" : "font-head text-kpi font-semibold"
+          hero ? "font-title text-kpi-hero font-semibold" : "font-head text-kpi font-semibold"
         }
       >
         {value}
@@ -205,5 +206,5 @@ export function Check() {
 }
 
 // Table cell classes shared by the flow pages.
-export const TH = "px-3 py-2 text-left font-head text-label font-bold uppercase text-muted";
+export const TH = "px-3 py-2 text-left font-head text-label font-semibold text-muted";
 export const TD = "border-b border-hairline px-3 py-2";

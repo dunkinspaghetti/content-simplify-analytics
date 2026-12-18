@@ -1,7 +1,7 @@
 // The page frame: header (wordmark, tool name, Owner and Analyst switch, money label), the best on
-// a computer notice, the page and the footer. Square, hairline, no shadow (design.md).
+// a computer notice, the page and the footer. Leaf mark, rounded cards, soft shadow (design.md).
 
-import { type ReactNode, useEffect } from "react";
+import { type ReactNode, useEffect, useState } from "react";
 import { CURRENCIES } from "../format.ts";
 import { FEEDBACK_HREF, HEALTH_HREF, HOME_HREF, PRIVACY_HREF, type Route } from "./route.ts";
 import { useSettings, VIEWS } from "./settings.tsx";
@@ -25,14 +25,21 @@ function Header({ route }: { route: Route }) {
   const { view, setView, currency, setCurrency, resultsShown } = useSettings();
   const tool = route.name === "tool" ? toolById(route.id) : undefined;
   return (
-    <header className="shell sticky top-0 z-10 border-b border-rule bg-page print:hidden">
+    <header className="shell sticky top-0 z-10 border-b border-rule bg-page/95 print:hidden">
       <div className="mx-auto flex min-h-16 max-w-[1280px] flex-wrap items-center gap-x-6 gap-y-2 px-6 py-2">
-        <a href={HOME_HREF} className="flex items-center gap-3">
-          <span className="font-title text-[20px] font-bold leading-none tracking-[-0.02em]">
-            Content Simplify
+        <a href={HOME_HREF} className="brand flex items-center gap-2.5">
+          <img
+            src={`${import.meta.env.BASE_URL}brand-mark.svg`}
+            alt=""
+            width={32}
+            height={32}
+            className="brand-mark size-8"
+          />
+          <span className="font-head text-[19px] font-bold leading-none tracking-[-0.02em]">
+            <span className="text-ink">Content</span> <span className="text-primary">Simplify</span>
           </span>
-          <span aria-hidden="true" className="h-4 w-px bg-hairline" />
-          <span className="font-head text-label font-bold uppercase text-ink-2">Analytics</span>
+          <span aria-hidden="true" className="h-4 w-px bg-edge" />
+          <span className="font-head text-small font-semibold text-ink-2">Analytics</span>
         </a>
         {tool && (
           <div className="border-l border-hairline pl-6">
@@ -58,7 +65,7 @@ function Header({ route }: { route: Route }) {
             <select
               value={currency}
               onChange={(e) => setCurrency(e.target.value)}
-              className="h-8 border border-hairline bg-sunken px-2 font-num text-small"
+              className="h-8 rounded-sm border border-edge bg-card px-2 font-num text-small"
             >
               {CURRENCIES.map((code) => (
                 <option key={code}>{code}</option>
@@ -74,6 +81,14 @@ function Header({ route }: { route: Route }) {
 export function AppShell({ route, children }: { route: Route; children: ReactNode }) {
   useEffect(() => {
     document.title = titleFor(route);
+  }, [route]);
+  // Cards rise in once when a page opens (design.md Motion), not on every remount.
+  const [entering, setEntering] = useState(true);
+  // biome-ignore lint/correctness/useExhaustiveDependencies: replays only when the route changes
+  useEffect(() => {
+    setEntering(true);
+    const done = window.setTimeout(() => setEntering(false), 1000);
+    return () => window.clearTimeout(done);
   }, [route]);
   return (
     <div className="min-h-screen bg-page text-ink">
@@ -94,6 +109,7 @@ export function AppShell({ route, children }: { route: Route; children: ReactNod
       <main
         id="main"
         tabIndex={-1}
+        data-enter={entering ? "" : undefined}
         className="mx-auto box-border max-w-[1280px] px-6 py-8 outline-none"
       >
         {children}

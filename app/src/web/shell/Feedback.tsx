@@ -11,7 +11,7 @@ const MAX = 2000;
 
 type State = "idle" | "sending" | "sent" | "failed";
 
-const FIELD = "w-full border border-hairline bg-card px-3 py-2 text-ink";
+const FIELD = "w-full rounded-sm border border-edge bg-card px-3 py-2 text-ink";
 
 export function Feedback() {
   const [state, setState] = useState<State>("idle");
@@ -34,7 +34,7 @@ export function Feedback() {
         <h1
           data-page-heading
           tabIndex={-1}
-          className="font-title text-page-title font-bold outline-none"
+          className="font-title text-page-title font-semibold outline-none"
         >
           Tell us what you think
         </h1>
@@ -88,7 +88,7 @@ export function Feedback() {
               <button
                 type="submit"
                 disabled={state === "sending"}
-                className="h-9 bg-primary px-4 font-head text-small font-semibold text-card hover:bg-primary-strong"
+                className="h-10 rounded-full bg-primary px-5 font-head transition-colors text-small font-semibold text-card hover:bg-primary-strong"
               >
                 {state === "sending" ? "Sending..." : "Send"}
               </button>

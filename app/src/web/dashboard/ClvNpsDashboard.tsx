@@ -41,7 +41,7 @@ import {
 import { DataNotice } from "./DataNotice.tsx";
 import { NextStep } from "./NextStep.tsx";
 
-const th = "sticky top-0 bg-sunken px-3 py-2 font-head text-label font-bold uppercase text-muted";
+const th = "sticky top-0 bg-sunken px-3 py-2 font-head text-label font-semibold text-muted";
 const td = "border-b border-hairline px-3 py-2 align-top";
 const num = "text-right font-num tabular-nums";
 
@@ -153,7 +153,7 @@ export function ClvNpsDashboard({
           <h1
             data-step-heading
             tabIndex={-1}
-            className="mt-2 font-title text-page-title font-bold outline-none"
+            className="mt-2 font-title text-page-title font-semibold outline-none"
           >
             Your customers' value and loyalty
           </h1>
@@ -167,7 +167,10 @@ export function ClvNpsDashboard({
 
       {banner}
 
-      <section aria-labelledby="summary-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="summary-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="summary-heading" className="font-head text-section font-semibold">
           {plain.headline}
         </h2>
@@ -300,7 +303,7 @@ export function ClvNpsDashboard({
             {cards.map((c) => (
               <article
                 key={c.key}
-                className="flex flex-col gap-3 border border-hairline bg-card p-6"
+                className="flex flex-col gap-3 rounded-card border border-hairline bg-card shadow-card p-6"
               >
                 <div>
                   <BandTag word={c.word} />
@@ -459,7 +462,7 @@ function Analyst({
               setShowAllCustomers(false);
               setShowAllAnswers(false);
             }}
-            className="h-8 border border-hairline bg-sunken px-2 text-small"
+            className="h-8 rounded-sm border border-edge bg-card px-2 text-small"
           >
             <option value={ALL_GROUPS}>All groups</option>
             {SEGMENTS.map((s) => (
@@ -487,7 +490,10 @@ function Analyst({
         />
       )}
 
-      <section aria-labelledby="groups-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="groups-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="groups-heading" className="font-head text-section font-semibold">
           Group by group
         </h2>
@@ -582,7 +588,7 @@ function Analyst({
               value={draft}
               placeholder="60"
               onChange={(e) => setDraft(e.target.value)}
-              className="h-9 w-32 border border-hairline bg-sunken px-2 text-right font-num tabular-nums"
+              className="h-9 w-32 rounded-sm border border-edge bg-card px-2 text-right font-num tabular-nums"
             />
           </label>
           <div className="flex gap-4 pb-1">
@@ -608,7 +614,10 @@ function Analyst({
         </p>
       </Card>
 
-      <section aria-labelledby="customers-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="customers-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="customers-heading" className="font-head text-section font-semibold">
           Customer by customer ({customerList.length})
         </h2>
@@ -710,7 +719,10 @@ function Analyst({
         )}
       </section>
 
-      <section aria-labelledby="answers-heading" className="border border-hairline bg-card p-6">
+      <section
+        aria-labelledby="answers-heading"
+        className="rounded-card border border-hairline bg-card shadow-card p-6"
+      >
         <h2 id="answers-heading" className="font-head text-section font-semibold">
           Survey answers ({answerList.length})
         </h2>

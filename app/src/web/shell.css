@@ -42,7 +42,6 @@ body {
   .shell :where(button, select) {
     font: inherit;
     color: inherit;
-    border-radius: 0;
     background-color: transparent;
   }
 
@@ -53,6 +52,91 @@ body {
   :focus-visible {
     outline: 2px solid var(--color-focus);
     outline-offset: 2px;
+  }
+}
+
+/* Motion (design.md "Motion"): cards rise in once, the leaf mark grows in and sways on hover,
+   clickable cards lift. All of it stops under prefers-reduced-motion. */
+.brand-mark {
+  transform-origin: 50% 92%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .brand-mark {
+    animation: cs-grow 700ms var(--ease-out) 80ms both;
+  }
+  /* Keep cs-grow in the list so leaving the hover does not restart the grow. */
+  .brand:hover .brand-mark,
+  .brand:focus-visible .brand-mark {
+    animation:
+      cs-grow 700ms var(--ease-out) 80ms both,
+      cs-sway 900ms ease-in-out;
+  }
+  main[data-enter] .rounded-card {
+    animation: cs-rise 480ms var(--ease-out) backwards;
+  }
+  main[data-enter] .rounded-card:nth-child(2) {
+    animation-delay: 60ms;
+  }
+  main[data-enter] .rounded-card:nth-child(3) {
+    animation-delay: 120ms;
+  }
+  main[data-enter] .rounded-card:nth-child(n + 4) {
+    animation-delay: 180ms;
+  }
+  main .lift {
+    transition:
+      translate 240ms var(--ease-out),
+      box-shadow 240ms var(--ease-out),
+      border-color 240ms var(--ease-out);
+  }
+  main .lift:hover,
+  main .lift:focus-within {
+    translate: 0 -2px;
+    border-color: var(--color-edge);
+    box-shadow: var(--shadow-card-hover);
+  }
+}
+@keyframes cs-rise {
+  from {
+    opacity: 0;
+    translate: 0 12px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@keyframes cs-grow {
+  from {
+    transform: scale(0.55) translateY(6%);
+    opacity: 0;
+  }
+  60% {
+    opacity: 1;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes cs-sway {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  30% {
+    transform: rotate(-5deg);
+  }
+  65% {
+    transform: rotate(3deg);
+  }
+}
+/* Unlayered, so this beats the shadow-card utility without !important. */
+@media print {
+  main .rounded-card,
+  main .lift {
+    box-shadow: none;
+    animation: none;
   }
 }
 

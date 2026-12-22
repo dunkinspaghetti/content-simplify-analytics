@@ -72,6 +72,15 @@ export function Privacy() {
         </p>
       </Card>
 
+      <Card title="Pro waitlist">
+        <p className="text-ink-2">
+          The Join the waitlist button under a dashboard opens our Substack page in a new tab. We
+          count that the button was pressed, like the other buttons. Nothing from your file goes
+          with it. If you subscribe there, Substack handles your email address under its own privacy
+          policy.
+        </p>
+      </Card>
+
       <Card title="Feedback">
         <p className="text-ink-2">
           If you send a note on the feedback page, we receive the note, the rating and the reply

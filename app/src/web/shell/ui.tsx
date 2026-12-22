@@ -23,16 +23,23 @@ const BUTTON: Record<ButtonKind, string> = {
 export function LinkButton({
   kind = "primary",
   href,
+  newTab = false,
+  onClick,
   children,
 }: {
   kind?: ButtonKind;
   href: string;
+  // Opens another site in a new tab, so the person keeps their results here.
+  newTab?: boolean;
+  onClick?: () => void;
   children: ReactNode;
 }) {
   return (
     <a
       className={`${BUTTON[kind]} inline-flex items-center font-head text-small font-semibold`}
       href={href}
+      onClick={onClick}
+      {...(newTab && { target: "_blank", rel: "noopener noreferrer" })}
     >
       {children}
     </a>

@@ -12,6 +12,7 @@ export const EVENTS = [
   "print",
   "prompt_copy",
   "feedback_sent",
+  "pro_waitlist_click",
 ] as const;
 export type AnalyticsEvent = (typeof EVENTS)[number];
 

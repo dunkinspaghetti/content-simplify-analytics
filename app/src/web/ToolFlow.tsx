@@ -14,6 +14,7 @@ import { todayIso } from "./format.ts";
 import { ImportStep, type RunExtra } from "./ImportStep.tsx";
 import { ManualForm } from "./ManualForm.tsx";
 import { exampleOrdersTable } from "./orders-mode.ts";
+import { ProWaitlist } from "./ProWaitlist.tsx";
 import { type RunOutcome, type RunRequest, runTable } from "./run-table.ts";
 import { ErrorPanel, LoadingPanel, Nav, Rail, type Step } from "./Shell.tsx";
 import { StartScreen } from "./StartScreen.tsx";
@@ -395,6 +396,7 @@ export function ToolFlow({ engine: toolEngine, currency, view, onResultsShown }:
                 </>
               )}
             </Nav>
+            <ProWaitlist />
             {step === 5 && (
               // The charts of step 4, kept out of sight so Save the charts as a picture still finds them, and
               // printed after the plan so the PDF from step 5 holds the dashboard too.
